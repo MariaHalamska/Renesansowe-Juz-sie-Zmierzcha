@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://oe5nj074acyr"]
 
+[ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="1_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://crnpd3dp0bjv8" path="res://assets/grafikaliscie.png" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://w0hpyv7d2udx" path="res://assets/czarnyplatform.png" id="2_0xm2m"]
 
@@ -14,101 +16,107 @@ size = Vector2(1162, 131)
 
 [node name="main" type="Node2D" unique_id=1259678776]
 
+[node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=221807768]
+position = Vector2(579, 349)
+texture = ExtResource("1_1bvp3")
+
 [node name="player" parent="." unique_id=839408624 instance=ExtResource("1_ig7tw")]
 position = Vector2(240, 332)
 
-[node name="blackplatform5" type="Sprite2D" parent="." unique_id=124478079]
+[node name="pieciolinia" type="Node2D" parent="." unique_id=454423544]
 position = Vector2(571, 208)
+
+[node name="blackplatform5" type="Sprite2D" parent="pieciolinia" unique_id=124478079]
 texture = ExtResource("2_0xm2m")
 
-[node name="empyplatform4" type="Sprite2D" parent="blackplatform5" unique_id=2096980458]
+[node name="empyplatform4" type="Sprite2D" parent="pieciolinia/blackplatform5" unique_id=2096980458]
 position = Vector2(-333, 42)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform5/empyplatform4" unique_id=2006863945]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform5/empyplatform4" unique_id=2006863945]
 position = Vector2(1, 12)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform5/empyplatform4/StaticBody2D" unique_id=129139353]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform5/empyplatform4/StaticBody2D" unique_id=129139353]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform5" unique_id=227603809]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform5" unique_id=227603809]
 position = Vector2(-333, 16)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform5/StaticBody2D" unique_id=1414235378]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform5/StaticBody2D" unique_id=1414235378]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="blackplatform4" type="Sprite2D" parent="." unique_id=1231412878]
-position = Vector2(573, 281)
+[node name="blackplatform4" type="Sprite2D" parent="pieciolinia" unique_id=1231412878]
+position = Vector2(2, 73)
 texture = ExtResource("2_0xm2m")
 
-[node name="empyplatform3" type="Sprite2D" parent="blackplatform4" unique_id=722694831]
+[node name="empyplatform3" type="Sprite2D" parent="pieciolinia/blackplatform4" unique_id=722694831]
 position = Vector2(-334, 24)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform4/empyplatform3" unique_id=1601720984]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform4/empyplatform3" unique_id=1601720984]
 position = Vector2(0, 26)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform4/empyplatform3/StaticBody2D" unique_id=585622296]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform4/empyplatform3/StaticBody2D" unique_id=585622296]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform4" unique_id=192689664]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform4" unique_id=192689664]
 position = Vector2(-333, 21)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform4/StaticBody2D" unique_id=331180891]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform4/StaticBody2D" unique_id=331180891]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="blackplatform3" type="Sprite2D" parent="." unique_id=281596390]
-position = Vector2(573, 354)
+[node name="blackplatform3" type="Sprite2D" parent="pieciolinia" unique_id=281596390]
+position = Vector2(2, 146)
 texture = ExtResource("2_0xm2m")
 
-[node name="empyplatform2" type="Sprite2D" parent="blackplatform3" unique_id=1874024402]
+[node name="empyplatform2" type="Sprite2D" parent="pieciolinia/blackplatform3" unique_id=1874024402]
 position = Vector2(-332, 39)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform3/empyplatform2" unique_id=1920126066]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform3/empyplatform2" unique_id=1920126066]
 position = Vector2(0, 13)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform3/empyplatform2/StaticBody2D" unique_id=271620919]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform3/empyplatform2/StaticBody2D" unique_id=271620919]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform3" unique_id=1631410209]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform3" unique_id=1631410209]
 position = Vector2(-333, 15)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform3/StaticBody2D" unique_id=1906475530]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform3/StaticBody2D" unique_id=1906475530]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="blackplatform2" type="Sprite2D" parent="." unique_id=1541576908]
-position = Vector2(574, 427)
+[node name="blackplatform2" type="Sprite2D" parent="pieciolinia" unique_id=1541576908]
+position = Vector2(3, 219)
 texture = ExtResource("2_0xm2m")
 
-[node name="empyplatform1" type="Sprite2D" parent="blackplatform2" unique_id=1720101873]
+[node name="empyplatform1" type="Sprite2D" parent="pieciolinia/blackplatform2" unique_id=1720101873]
 position = Vector2(-332, 41)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform2/empyplatform1" unique_id=1001075066]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform2/empyplatform1" unique_id=1001075066]
 position = Vector2(0, 9)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform2/empyplatform1/StaticBody2D" unique_id=968407074]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform2/empyplatform1/StaticBody2D" unique_id=968407074]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform2" unique_id=1903303897]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform2" unique_id=1903303897]
 position = Vector2(-333, 21)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform2/StaticBody2D" unique_id=1957944409]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform2/StaticBody2D" unique_id=1957944409]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="blackplatform1" type="Sprite2D" parent="." unique_id=137716558]
-position = Vector2(575, 497)
+[node name="blackplatform1" type="Sprite2D" parent="pieciolinia" unique_id=137716558]
+position = Vector2(4, 289)
 texture = ExtResource("2_0xm2m")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="blackplatform1" unique_id=403359911]
+[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform1" unique_id=403359911]
 position = Vector2(-333, 21)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="blackplatform1/StaticBody2D" unique_id=2108123626]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform1/StaticBody2D" unique_id=2108123626]
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
@@ -125,3 +133,7 @@ position = Vector2(0, 11.75)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1630853740]
 position = Vector2(578, 42.75)
 shape = SubResource("RectangleShape2D_dr13a")
+
+[node name="Grafikaliscie" type="Sprite2D" parent="StaticBody2D" unique_id=493526065]
+position = Vector2(575, 343.25)
+texture = ExtResource("1_h2yge")
