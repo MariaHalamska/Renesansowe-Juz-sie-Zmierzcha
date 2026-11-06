@@ -2,9 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://4ejhtm4pg5ol" path="res://main.gd" id="1_kek77"]
 [ext_resource type="Texture2D" uid="uid://w0hpyv7d2udx" path="res://assets/czarnyplatform.png" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://clv3qg5xks30d" path="res://assets/clippinglisciestatic.png" id="2_7mycd"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_lquwl"]
 [ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="5_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cwdsvix6tnxyb" path="res://note.tscn" id="7_272bh"]
+[ext_resource type="AudioStream" uid="uid://nq8qj821mw3j" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
 size = Vector2(32, 8)
@@ -16,17 +20,12 @@ size = Vector2(1163, 129.5)
 size = Vector2(1162, 131)
 
 [node name="main" type="Node2D" unique_id=1259678776]
+script = ExtResource("1_kek77")
 
 [node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=221807768]
 position = Vector2(642, 363.00003)
 scale = Vector2(1.109375, 1.1617901)
 texture = ExtResource("1_1bvp3")
-
-[node name="Parallax2D" parent="." unique_id=448825853 instance=ExtResource("2_lquwl")]
-autoscroll = Vector2(-200, 0)
-
-[node name="player" parent="." unique_id=977608398 instance=ExtResource("1_ig7tw")]
-position = Vector2(240, 332)
 
 [node name="pieciolinia" type="Node2D" parent="." unique_id=454423544]
 position = Vector2(571, 208)
@@ -131,6 +130,50 @@ position = Vector2(-333, 21)
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
+[node name="Notes" type="Node2D" parent="." unique_id=1655346959]
+position = Vector2(802, 459)
+
+[node name="Note3" parent="Notes" unique_id=1589986644 instance=ExtResource("7_272bh")]
+position = Vector2(154, -116)
+
+[node name="Note4" parent="Notes" unique_id=1194782369 instance=ExtResource("7_272bh")]
+position = Vector2(311, -167)
+
+[node name="Note5" parent="Notes" unique_id=1598321954 instance=ExtResource("7_272bh")]
+position = Vector2(528, -167)
+
+[node name="Note6" parent="Notes" unique_id=1502588055 instance=ExtResource("7_272bh")]
+position = Vector2(706, -98)
+
+[node name="Note7" parent="Notes" unique_id=23307964 instance=ExtResource("7_272bh")]
+position = Vector2(775, 12)
+
+[node name="Note8" parent="Notes" unique_id=1989610960 instance=ExtResource("7_272bh")]
+position = Vector2(922, 86)
+
+[node name="Note9" parent="Notes" unique_id=914617271 instance=ExtResource("7_272bh")]
+position = Vector2(1102, -108)
+
+[node name="Note10" parent="Notes" unique_id=1600723871 instance=ExtResource("7_272bh")]
+position = Vector2(1197, -222)
+
+[node name="Note2" parent="Notes" unique_id=1251987774 instance=ExtResource("7_272bh")]
+
+[node name="Note" parent="Notes" unique_id=557093734 instance=ExtResource("7_272bh")]
+position = Vector2(-147, -66)
+
+[node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1248167245]
+clip_children = 2
+texture = ExtResource("2_7mycd")
+offset = Vector2(640, 360)
+
+[node name="Parallax2D" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("2_lquwl")]
+scroll_offset = Vector2(-21, 0)
+autoscroll = Vector2(-200, 0)
+
+[node name="player" parent="." unique_id=977608398 instance=ExtResource("1_ig7tw")]
+position = Vector2(240, 332)
+
 [node name="FloorStaticBody2D" type="StaticBody2D" parent="." unique_id=841065897]
 position = Vector2(579, 611)
 
@@ -148,3 +191,24 @@ shape = SubResource("RectangleShape2D_dr13a")
 [node name="Grafikaliscie" type="Sprite2D" parent="StaticBody2D" unique_id=493526065]
 position = Vector2(643, 353.25)
 texture = ExtResource("5_7mycd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665418308]
+
+[node name="NotesLabel" type="Label" parent="CanvasLayer" unique_id=464818276]
+offset_left = 528.0
+offset_top = 628.0
+offset_right = 629.0
+offset_bottom = 697.0
+theme_override_font_sizes/font_size = 50
+text = "Test"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2034304605]
+stream = ExtResource("8_5vw27")
+autoplay = true
+
+[node name="Timer" type="Timer" parent="." unique_id=1317715745]
+wait_time = 10.0
+one_shot = true
+autostart = true

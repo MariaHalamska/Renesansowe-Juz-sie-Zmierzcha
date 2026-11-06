@@ -17,6 +17,10 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0.91196626, 0.42459923, 0.26948825, 1)
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameMenager="*uid://x8hyary1liy0"
+
 [display]
 
 window/size/viewport_width=1280
