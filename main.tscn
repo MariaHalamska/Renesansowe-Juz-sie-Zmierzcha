@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://oe5nj074acyr"]
 
 [ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="1_1bvp3"]
-[ext_resource type="Texture2D" uid="uid://crnpd3dp0bjv8" path="res://assets/grafikaliscie.png" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://w0hpyv7d2udx" path="res://assets/czarnyplatform.png" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="5_7mycd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
 size = Vector2(32, 8)
@@ -17,16 +18,22 @@ size = Vector2(1162, 131)
 [node name="main" type="Node2D" unique_id=1259678776]
 
 [node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=221807768]
-position = Vector2(579, 349)
+position = Vector2(642, 363.00003)
+scale = Vector2(1.109375, 1.1617901)
 texture = ExtResource("1_1bvp3")
 
-[node name="player" parent="." unique_id=839408624 instance=ExtResource("1_ig7tw")]
+[node name="Parallax2D" parent="." unique_id=448825853 instance=ExtResource("2_lquwl")]
+autoscroll = Vector2(-200, 0)
+
+[node name="player" parent="." unique_id=977608398 instance=ExtResource("1_ig7tw")]
 position = Vector2(240, 332)
 
 [node name="pieciolinia" type="Node2D" parent="." unique_id=454423544]
 position = Vector2(571, 208)
 
 [node name="blackplatform5" type="Sprite2D" parent="pieciolinia" unique_id=124478079]
+position = Vector2(83.23999, 0.5)
+scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
 
 [node name="empyplatform4" type="Sprite2D" parent="pieciolinia/blackplatform5" unique_id=2096980458]
@@ -47,7 +54,8 @@ shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
 [node name="blackplatform4" type="Sprite2D" parent="pieciolinia" unique_id=1231412878]
-position = Vector2(2, 73)
+position = Vector2(85.23999, 73.5)
+scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
 
 [node name="empyplatform3" type="Sprite2D" parent="pieciolinia/blackplatform4" unique_id=722694831]
@@ -68,7 +76,8 @@ shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
 [node name="blackplatform3" type="Sprite2D" parent="pieciolinia" unique_id=281596390]
-position = Vector2(2, 146)
+position = Vector2(85.23999, 146.5)
+scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
 
 [node name="empyplatform2" type="Sprite2D" parent="pieciolinia/blackplatform3" unique_id=1874024402]
@@ -89,7 +98,8 @@ shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
 [node name="blackplatform2" type="Sprite2D" parent="pieciolinia" unique_id=1541576908]
-position = Vector2(3, 219)
+position = Vector2(86.23999, 219.5)
+scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
 
 [node name="empyplatform1" type="Sprite2D" parent="pieciolinia/blackplatform2" unique_id=1720101873]
@@ -110,7 +120,8 @@ shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
 [node name="blackplatform1" type="Sprite2D" parent="pieciolinia" unique_id=137716558]
-position = Vector2(4, 289)
+position = Vector2(87.23999, 289.5)
+scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform1" unique_id=403359911]
@@ -135,5 +146,5 @@ position = Vector2(578, 42.75)
 shape = SubResource("RectangleShape2D_dr13a")
 
 [node name="Grafikaliscie" type="Sprite2D" parent="StaticBody2D" unique_id=493526065]
-position = Vector2(575, 343.25)
-texture = ExtResource("1_h2yge")
+position = Vector2(643, 353.25)
+texture = ExtResource("5_7mycd")

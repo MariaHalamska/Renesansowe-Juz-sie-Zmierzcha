@@ -2,32 +2,37 @@
 
 [ext_resource type="Script" uid="uid://cgwkga8cpc4jx" path="res://StartScreen.gd" id="1_s4vtk"]
 [ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_mqr7l"]
-[ext_resource type="Texture2D" uid="uid://crnpd3dp0bjv8" path="res://assets/grafikaliscie.png" id="3_t2adt"]
+[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="3_t2adt"]
+[ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="4_vno1p"]
 
 [node name="StartScreen" type="Node2D" unique_id=874641324]
 script = ExtResource("1_s4vtk")
 
 [node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=588830654]
-position = Vector2(578, 314)
+position = Vector2(637, 353.5)
+scale = Vector2(1.1024306, 1.1219136)
 texture = ExtResource("2_mqr7l")
 
+[node name="Parallax2D" parent="." unique_id=448825853 instance=ExtResource("3_t2adt")]
+autoscroll = Vector2(-100, 0)
+
 [node name="PlayButton" type="Button" parent="." unique_id=894048172]
-offset_left = 449.0
-offset_top = 190.0
-offset_right = 676.0
-offset_bottom = 276.0
+offset_left = 535.0
+offset_top = 234.0
+offset_right = 762.0
+offset_bottom = 320.0
 text = "Play"
 
 [node name="QuitButton" type="Button" parent="." unique_id=1614211750]
-offset_left = 454.0
-offset_top = 327.0
-offset_right = 681.0
-offset_bottom = 413.0
+offset_left = 535.0
+offset_top = 371.0
+offset_right = 762.0
+offset_bottom = 457.0
 text = "Quit"
 
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=2113297428]
-position = Vector2(576, 315)
-texture = ExtResource("3_t2adt")
+position = Vector2(640, 360)
+texture = ExtResource("4_vno1p")
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
