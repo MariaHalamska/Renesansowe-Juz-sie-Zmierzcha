@@ -25,7 +25,7 @@ func _physics_process(delta: float) -> void:
 		anim.play("jump")
 	
 	move_and_slide()
-	notes_label.text="Notes: " + str(notes_collected) 
+	notes_label.text="Score: " + str(notes_collected) 
 	
 func _input(event : InputEvent):
 	if(event.is_action_pressed("ui_down") and is_on_floor()):

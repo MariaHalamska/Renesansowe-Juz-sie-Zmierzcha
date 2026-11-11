@@ -3,10 +3,11 @@
 [ext_resource type="Script" uid="uid://xkrg7jqjedb5" path="res://results.gd" id="1_amp1b"]
 [ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_7jyyn"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_mabgl"]
-[ext_resource type="Texture2D" uid="uid://bhl4mte3044i" path="res://assets/reset.png" id="3_5erdf"]
+[ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="3_vys4n"]
 [ext_resource type="Texture2D" uid="uid://clv3qg5xks30d" path="res://assets/clippinglisciestatic.png" id="4_pxnt6"]
-[ext_resource type="Texture2D" uid="uid://dpp7v8achvlpn" path="res://assets/quit.png" id="4_vys4n"]
 [ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="6_vys4n"]
+[ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_qhdta"]
+[ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_vys4n"]
 
 [node name="results" type="Node2D" unique_id=827535749]
 script = ExtResource("1_amp1b")
@@ -16,38 +17,49 @@ position = Vector2(637, 353.5)
 scale = Vector2(1.1024306, 1.1219136)
 texture = ExtResource("2_7jyyn")
 
-[node name="ScoreLabel" type="Label" parent="." unique_id=497090564]
-offset_left = 343.0
-offset_top = 259.0
-offset_right = 578.0
-offset_bottom = 369.0
-theme_override_colors/font_color = Color(1, 0.47058824, 0.22745098, 1)
-theme_override_font_sizes/font_size = 80
-text = "Score:"
-
 [node name="Button" type="Button" parent="." unique_id=20745916]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 409.0
-offset_top = 423.0
-offset_right = 545.0
-offset_bottom = 495.00003
+offset_left = 803.0
+offset_top = 251.0
+offset_right = 939.00006
+offset_bottom = 327.0
 grow_horizontal = 2
 grow_vertical = 2
-icon = ExtResource("3_5erdf")
+theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
+theme_override_colors/font_pressed_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
+theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
+theme_override_fonts/font = ExtResource("3_vys4n")
+theme_override_font_sizes/font_size = 45
+text = "Reset"
 flat = true
 
 [node name="QuitButton" type="Button" parent="." unique_id=1504741726]
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 585.0
-offset_top = 423.0
-offset_right = 721.0
-offset_bottom = 495.0
-icon = ExtResource("4_vys4n")
+offset_left = 808.0
+offset_top = 373.0
+offset_right = 943.99994
+offset_bottom = 449.0
+theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
+theme_override_colors/font_pressed_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
+theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
+theme_override_fonts/font = ExtResource("3_vys4n")
+theme_override_font_sizes/font_size = 45
+text = "Wyjdź"
 flat = true
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=497090564]
+offset_left = 204.0
+offset_top = 377.0
+offset_right = 439.0
+offset_bottom = 487.0
+theme_override_colors/font_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
+theme_override_fonts/font = ExtResource("3_vys4n")
+theme_override_font_sizes/font_size = 48
+text = "Score:"
 
 [node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1709263832]
 clip_children = 1
@@ -55,12 +67,28 @@ texture = ExtResource("4_pxnt6")
 offset = Vector2(640, 360)
 
 [node name="Parallax2D" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("2_mabgl")]
-scroll_offset = Vector2(-91, 0)
+scroll_offset = Vector2(-61, -1)
 autoscroll = Vector2(-100, 0)
 
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=1204373602]
 position = Vector2(640, 360)
 texture = ExtResource("6_vys4n")
+
+[node name="Juzsiezmierchatytul" type="Sprite2D" parent="." unique_id=1630182050]
+visible = false
+position = Vector2(435.99997, 335)
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("8_vys4n")
+
+[node name="Label" type="Label" parent="." unique_id=1795259088]
+offset_left = 199.0
+offset_top = 226.0
+offset_right = 689.0
+offset_bottom = 338.0
+theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
+theme_override_fonts/font = ExtResource("8_qhdta")
+theme_override_font_sizes/font_size = 75
+text = "Już się zmierzcha"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

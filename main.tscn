@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="5_7mycd"]
 [ext_resource type="PackedScene" uid="uid://cwdsvix6tnxyb" path="res://note.tscn" id="7_272bh"]
 [ext_resource type="AudioStream" uid="uid://nq8qj821mw3j" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
+[ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="9_4c57u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
 size = Vector2(32, 8)
@@ -195,12 +196,14 @@ texture = ExtResource("5_7mycd")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665418308]
 
 [node name="NotesLabel" type="Label" parent="CanvasLayer" unique_id=464818276]
-offset_left = 528.0
-offset_top = 628.0
-offset_right = 629.0
-offset_bottom = 697.0
-theme_override_font_sizes/font_size = 50
-text = "Test"
+offset_left = 59.0
+offset_top = 9.0
+offset_right = 179.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(1, 1, 0.90588236, 1)
+theme_override_fonts/font = ExtResource("9_4c57u")
+theme_override_font_sizes/font_size = 60
+text = "Score"
 horizontal_alignment = 1
 vertical_alignment = 1
 
