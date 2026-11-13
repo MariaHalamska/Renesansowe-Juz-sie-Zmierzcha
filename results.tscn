@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://oi0ghkw3marm"]
 
 [ext_resource type="Script" uid="uid://xkrg7jqjedb5" path="res://results.gd" id="1_amp1b"]
-[ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_7jyyn"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_mabgl"]
+[ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_qhdta"]
 [ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="3_vys4n"]
-[ext_resource type="Texture2D" uid="uid://clv3qg5xks30d" path="res://assets/clippinglisciestatic.png" id="4_pxnt6"]
-[ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="6_vys4n"]
+[ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="4_qhdta"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="6_0gb23"]
+[ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_n2gsa"]
 [ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_qhdta"]
 [ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_vys4n"]
 
@@ -13,18 +14,18 @@
 script = ExtResource("1_amp1b")
 
 [node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=893307168]
-position = Vector2(637, 353.5)
-scale = Vector2(1.1024306, 1.1219136)
-texture = ExtResource("2_7jyyn")
+position = Vector2(629, 365.99997)
+scale = Vector2(1.1562499, 1.154321)
+texture = ExtResource("2_qhdta")
 
 [node name="Button" type="Button" parent="." unique_id=20745916]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 803.0
-offset_top = 251.0
-offset_right = 939.00006
-offset_bottom = 327.0
+offset_left = 515.0
+offset_top = 339.0
+offset_right = 651.00006
+offset_bottom = 415.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
@@ -32,47 +33,50 @@ theme_override_colors/font_pressed_color = Color(0.6862745, 0.34117648, 0.054901
 theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
 theme_override_fonts/font = ExtResource("3_vys4n")
 theme_override_font_sizes/font_size = 45
-text = "Reset"
+text = "Restart"
 flat = true
 
 [node name="QuitButton" type="Button" parent="." unique_id=1504741726]
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 808.0
-offset_top = 373.0
-offset_right = 943.99994
-offset_bottom = 449.0
+offset_left = 1166.0
+offset_top = 1.0
+offset_right = 1302.0
+offset_bottom = 77.0
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_colors/font_pressed_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
 theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
 theme_override_fonts/font = ExtResource("3_vys4n")
 theme_override_font_sizes/font_size = 45
-text = "Wyjdź"
+text = "X"
 flat = true
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=497090564]
-offset_left = 204.0
-offset_top = 377.0
-offset_right = 439.0
-offset_bottom = 487.0
-theme_override_colors/font_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
+offset_left = 474.0
+offset_top = 237.0
+offset_right = 709.0
+offset_bottom = 347.0
+theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_fonts/font = ExtResource("3_vys4n")
-theme_override_font_sizes/font_size = 48
-text = "Score:"
+theme_override_font_sizes/font_size = 60
+text = "Score: 200"
 
 [node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1709263832]
 clip_children = 1
-texture = ExtResource("4_pxnt6")
+texture = ExtResource("4_qhdta")
 offset = Vector2(640, 360)
 
-[node name="Parallax2D" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("2_mabgl")]
-scroll_offset = Vector2(-61, -1)
+[node name="BG" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("2_mabgl")]
+visible = false
+autoscroll = Vector2(-100, 0)
+
+[node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("6_0gb23")]
 autoscroll = Vector2(-100, 0)
 
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=1204373602]
 position = Vector2(640, 360)
-texture = ExtResource("6_vys4n")
+texture = ExtResource("6_n2gsa")
 
 [node name="Juzsiezmierchatytul" type="Sprite2D" parent="." unique_id=1630182050]
 visible = false
@@ -81,6 +85,7 @@ scale = Vector2(0.44, 0.44)
 texture = ExtResource("8_vys4n")
 
 [node name="Label" type="Label" parent="." unique_id=1795259088]
+visible = false
 offset_left = 199.0
 offset_top = 226.0
 offset_right = 689.0

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bkfvqxsuikkg3"]
+
+[ext_resource type="Texture2D" uid="uid://bdk1c38msm6yd" path="res://assets/pieciolinia2.png" id="1_g31rj"]
+
+[node name="Parallax2D" type="Parallax2D" unique_id=1813239099]
+repeat_size = Vector2(2560, 0)
+
+[node name="Pieciolinia2" type="Sprite2D" parent="." unique_id=274062203]
+position = Vector2(1280, 360)
+scale = Vector2(1, 0.8)
+texture = ExtResource("1_g31rj")

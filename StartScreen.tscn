@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://buquduy7luphu"]
 
 [ext_resource type="Script" uid="uid://cgwkga8cpc4jx" path="res://StartScreen.gd" id="1_s4vtk"]
-[ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_mqr7l"]
+[ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_bhimr"]
+[ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="3_bhimr"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="3_t2adt"]
-[ext_resource type="Texture2D" uid="uid://clv3qg5xks30d" path="res://assets/clippinglisciestatic.png" id="3_vno1p"]
-[ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="4_vno1p"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_xupoq"]
 [ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="5_06rl2"]
+[ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_xupoq"]
 [ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_06rl2"]
 [ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_bhimr"]
 
@@ -13,27 +14,30 @@
 script = ExtResource("1_s4vtk")
 
 [node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=588830654]
-position = Vector2(637, 353.5)
-scale = Vector2(1.1024306, 1.1219136)
-texture = ExtResource("2_mqr7l")
+position = Vector2(642.5, 347)
+scale = Vector2(1.1536459, 1.1728395)
+texture = ExtResource("2_bhimr")
+
+[node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("3_xupoq")]
+autoscroll = Vector2(-100, 0)
 
 [node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=397410174]
 clip_children = 1
-texture = ExtResource("3_vno1p")
+texture = ExtResource("3_bhimr")
 offset = Vector2(640, 360)
 
 [node name="Parallax2D" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("3_t2adt")]
-scroll_offset = Vector2(0, -1)
+visible = false
 autoscroll = Vector2(-100, 0)
 
 [node name="PlayButton" type="Button" parent="." unique_id=894048172]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 402.0
-offset_top = 407.00003
-offset_right = 538.0
-offset_bottom = 483.00003
+offset_left = 544.0
+offset_top = 389.0
+offset_right = 680.0
+offset_bottom = 465.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1, 0.905)
@@ -50,21 +54,21 @@ flat = true
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 669.0
-offset_top = 403.0
-offset_right = 805.0
-offset_bottom = 479.0
+offset_left = 1173.0
+offset_top = -8.0
+offset_right = 1309.0
+offset_bottom = 68.0
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_colors/font_pressed_color = Color(0.6838295, 0.13571611, 0.16680667, 1)
 theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
 theme_override_fonts/font = ExtResource("5_06rl2")
 theme_override_font_sizes/font_size = 45
-text = "Wyjdź"
+text = "X"
 flat = true
 
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=2113297428]
 position = Vector2(640, 360)
-texture = ExtResource("4_vno1p")
+texture = ExtResource("6_xupoq")
 
 [node name="Juzsiezmierchatytul" type="Sprite2D" parent="." unique_id=580475014]
 visible = false
@@ -73,10 +77,10 @@ scale = Vector2(0.6875, 0.6875)
 texture = ExtResource("8_06rl2")
 
 [node name="Label" type="Label" parent="." unique_id=1019297131]
-offset_left = 387.0
-offset_top = 229.0
-offset_right = 877.0
-offset_bottom = 341.0
+offset_left = 377.0
+offset_top = 267.0
+offset_right = 867.0
+offset_bottom = 379.0
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_fonts/font = ExtResource("8_bhimr")
 theme_override_font_sizes/font_size = 75

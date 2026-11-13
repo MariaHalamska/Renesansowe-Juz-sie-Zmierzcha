@@ -4,21 +4,25 @@
 [ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://4ejhtm4pg5ol" path="res://main.gd" id="1_kek77"]
 [ext_resource type="Texture2D" uid="uid://w0hpyv7d2udx" path="res://assets/czarnyplatform.png" id="2_0xm2m"]
-[ext_resource type="Texture2D" uid="uid://clv3qg5xks30d" path="res://assets/clippinglisciestatic.png" id="2_7mycd"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_lquwl"]
-[ext_resource type="Texture2D" uid="uid://bklhn588cyst5" path="res://assets/lisciestatic.png" id="5_7mycd"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://ca0ya331nh0eb" path="res://assets/pieciolinia1.png" id="4_dg77c"]
+[ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="5_4c57u"]
 [ext_resource type="PackedScene" uid="uid://cwdsvix6tnxyb" path="res://note.tscn" id="7_272bh"]
 [ext_resource type="AudioStream" uid="uid://nq8qj821mw3j" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
+[ext_resource type="Texture2D" uid="uid://dl6hfjjoxsbuc" path="res://assets/ScoreUI.png" id="8_dg77c"]
+[ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="8_efxa6"]
 [ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="9_4c57u"]
+[ext_resource type="Texture2D" uid="uid://cywllhh7q8oia" path="res://assets/klucz.png" id="12_w48qg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
 size = Vector2(32, 8)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lgrxv"]
-size = Vector2(1163, 129.5)
+size = Vector2(1283.5, 129.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dr13a"]
-size = Vector2(1162, 131)
+size = Vector2(1283, 131)
 
 [node name="main" type="Node2D" unique_id=1259678776]
 script = ExtResource("1_kek77")
@@ -28,184 +32,186 @@ position = Vector2(642, 363.00003)
 scale = Vector2(1.109375, 1.1617901)
 texture = ExtResource("1_1bvp3")
 
+[node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("3_ycdy4")]
+autoscroll = Vector2(-200, 0)
+
 [node name="pieciolinia" type="Node2D" parent="." unique_id=454423544]
-position = Vector2(571, 208)
+position = Vector2(759, 208)
+
+[node name="platform1" type="StaticBody2D" parent="pieciolinia" unique_id=547060408]
+position = Vector2(-256, -11.999992)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform1" unique_id=956581115]
+position = Vector2(0, 67)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform2" type="StaticBody2D" parent="pieciolinia" unique_id=227603809]
+position = Vector2(-256, 66.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform2" unique_id=1414235378]
+position = Vector2(0, 15.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform3" type="StaticBody2D" parent="pieciolinia" unique_id=2006863945]
+position = Vector2(-256, 96.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform3" unique_id=129139353]
+position = Vector2(0, 14.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform4" type="StaticBody2D" parent="pieciolinia" unique_id=192689664]
+position = Vector2(-256, 127.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform4" unique_id=331180891]
+position = Vector2(0, 5.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform5" type="StaticBody2D" parent="pieciolinia" unique_id=1601720984]
+position = Vector2(-256, 153.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform5" unique_id=585622296]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform6" type="StaticBody2D" parent="pieciolinia" unique_id=1631410209]
+position = Vector2(-256, 180.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform6" unique_id=1906475530]
+position = Vector2(0, -5.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform7" type="StaticBody2D" parent="pieciolinia" unique_id=1920126066]
+position = Vector2(-256, 206.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform7" unique_id=271620919]
+position = Vector2(0, -6.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform8" type="StaticBody2D" parent="pieciolinia" unique_id=1903303897]
+position = Vector2(-256, 235.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform8" unique_id=1957944409]
+position = Vector2(0, -11.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform9" type="StaticBody2D" parent="pieciolinia" unique_id=1001075066]
+position = Vector2(-256, 258.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform9" unique_id=968407074]
+position = Vector2(0, -12.5)
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
+
+[node name="platform10" type="StaticBody2D" parent="pieciolinia" unique_id=403359911]
+visible = false
+position = Vector2(-256, 273)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform10" unique_id=2108123626]
+shape = SubResource("RectangleShape2D_no5bk")
+one_way_collision = true
 
 [node name="blackplatform5" type="Sprite2D" parent="pieciolinia" unique_id=124478079]
-position = Vector2(83.23999, 0.5)
+visible = false
+position = Vector2(83.23999, 24.5)
 scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
-
-[node name="empyplatform4" type="Sprite2D" parent="pieciolinia/blackplatform5" unique_id=2096980458]
-position = Vector2(-333, 42)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform5/empyplatform4" unique_id=2006863945]
-position = Vector2(1, 12)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform5/empyplatform4/StaticBody2D" unique_id=129139353]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform5" unique_id=227603809]
-position = Vector2(-333, 16)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform5/StaticBody2D" unique_id=1414235378]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
 
 [node name="blackplatform4" type="Sprite2D" parent="pieciolinia" unique_id=1231412878]
-position = Vector2(85.23999, 73.5)
+visible = false
+position = Vector2(85.23999, 85.5)
 scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
-
-[node name="empyplatform3" type="Sprite2D" parent="pieciolinia/blackplatform4" unique_id=722694831]
-position = Vector2(-334, 24)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform4/empyplatform3" unique_id=1601720984]
-position = Vector2(0, 26)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform4/empyplatform3/StaticBody2D" unique_id=585622296]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform4" unique_id=192689664]
-position = Vector2(-333, 21)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform4/StaticBody2D" unique_id=331180891]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
 
 [node name="blackplatform3" type="Sprite2D" parent="pieciolinia" unique_id=281596390]
-position = Vector2(85.23999, 146.5)
+visible = false
+position = Vector2(85.23999, 141.5)
 scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
-
-[node name="empyplatform2" type="Sprite2D" parent="pieciolinia/blackplatform3" unique_id=1874024402]
-position = Vector2(-332, 39)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform3/empyplatform2" unique_id=1920126066]
-position = Vector2(0, 13)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform3/empyplatform2/StaticBody2D" unique_id=271620919]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform3" unique_id=1631410209]
-position = Vector2(-333, 15)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform3/StaticBody2D" unique_id=1906475530]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
 
 [node name="blackplatform2" type="Sprite2D" parent="pieciolinia" unique_id=1541576908]
-position = Vector2(86.23999, 219.5)
+visible = false
+position = Vector2(86.23999, 197.5)
 scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
-
-[node name="empyplatform1" type="Sprite2D" parent="pieciolinia/blackplatform2" unique_id=1720101873]
-position = Vector2(-332, 41)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform2/empyplatform1" unique_id=1001075066]
-position = Vector2(0, 9)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform2/empyplatform1/StaticBody2D" unique_id=968407074]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
-
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform2" unique_id=1903303897]
-position = Vector2(-333, 21)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform2/StaticBody2D" unique_id=1957944409]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
 
 [node name="blackplatform1" type="Sprite2D" parent="pieciolinia" unique_id=137716558]
-position = Vector2(87.23999, 289.5)
+visible = false
+position = Vector2(87.23999, 249.5)
 scale = Vector2(1.24, 1)
 texture = ExtResource("2_0xm2m")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="pieciolinia/blackplatform1" unique_id=403359911]
-position = Vector2(-333, 21)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/blackplatform1/StaticBody2D" unique_id=2108123626]
-shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
+[node name="Pieciolinia" type="Sprite2D" parent="pieciolinia" unique_id=604916770]
+visible = false
+position = Vector2(68, 151)
+texture = ExtResource("4_dg77c")
 
 [node name="Notes" type="Node2D" parent="." unique_id=1655346959]
-position = Vector2(802, 459)
-
-[node name="Note3" parent="Notes" unique_id=1589986644 instance=ExtResource("7_272bh")]
-position = Vector2(154, -116)
-
-[node name="Note4" parent="Notes" unique_id=1194782369 instance=ExtResource("7_272bh")]
-position = Vector2(311, -167)
-
-[node name="Note5" parent="Notes" unique_id=1598321954 instance=ExtResource("7_272bh")]
-position = Vector2(528, -167)
-
-[node name="Note6" parent="Notes" unique_id=1502588055 instance=ExtResource("7_272bh")]
-position = Vector2(706, -98)
-
-[node name="Note7" parent="Notes" unique_id=23307964 instance=ExtResource("7_272bh")]
-position = Vector2(775, 12)
-
-[node name="Note8" parent="Notes" unique_id=1989610960 instance=ExtResource("7_272bh")]
-position = Vector2(922, 86)
-
-[node name="Note9" parent="Notes" unique_id=914617271 instance=ExtResource("7_272bh")]
-position = Vector2(1102, -108)
-
-[node name="Note10" parent="Notes" unique_id=1600723871 instance=ExtResource("7_272bh")]
-position = Vector2(1197, -222)
-
-[node name="Note2" parent="Notes" unique_id=1251987774 instance=ExtResource("7_272bh")]
+position = Vector2(925, 461)
 
 [node name="Note" parent="Notes" unique_id=557093734 instance=ExtResource("7_272bh")]
-position = Vector2(-147, -66)
+position = Vector2(-221, -174)
 
 [node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1248167245]
+visible = false
 clip_children = 2
-texture = ExtResource("2_7mycd")
+texture = ExtResource("5_4c57u")
 offset = Vector2(640, 360)
 
 [node name="Parallax2D" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("2_lquwl")]
-scroll_offset = Vector2(-21, 0)
+visible = false
 autoscroll = Vector2(-200, 0)
 
 [node name="player" parent="." unique_id=977608398 instance=ExtResource("1_ig7tw")]
-position = Vector2(240, 332)
+position = Vector2(502, 311)
+scale = Vector2(2.120001, 2.120001)
 
 [node name="FloorStaticBody2D" type="StaticBody2D" parent="." unique_id=841065897]
-position = Vector2(579, 611)
+position = Vector2(580, 548)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FloorStaticBody2D" unique_id=1250026716]
-position = Vector2(0, 1.75)
+position = Vector2(60.25, 1.75)
 shape = SubResource("RectangleShape2D_lgrxv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665418308]
+
+[node name="ScoreUi" type="Sprite2D" parent="CanvasLayer" unique_id=186950196]
+position = Vector2(256, 63)
+texture = ExtResource("8_dg77c")
+
+[node name="NotesLabel" type="Label" parent="CanvasLayer" unique_id=464818276]
+offset_left = 175.0
+offset_top = 7.0
+offset_right = 310.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("9_4c57u")
+theme_override_font_sizes/font_size = 36
+text = "Score: 200"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=384677379]
 position = Vector2(0, 11.75)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1630853740]
-position = Vector2(578, 42.75)
+position = Vector2(638.5, 62.25)
 shape = SubResource("RectangleShape2D_dr13a")
 
-[node name="Grafikaliscie" type="Sprite2D" parent="StaticBody2D" unique_id=493526065]
-position = Vector2(643, 353.25)
-texture = ExtResource("5_7mycd")
+[node name="Klucz" type="Sprite2D" parent="." unique_id=521763269]
+position = Vector2(343, 350)
+texture = ExtResource("12_w48qg")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665418308]
-
-[node name="NotesLabel" type="Label" parent="CanvasLayer" unique_id=464818276]
-offset_left = 59.0
-offset_top = 9.0
-offset_right = 179.0
-offset_bottom = 98.0
-theme_override_colors/font_color = Color(1, 1, 0.90588236, 1)
-theme_override_fonts/font = ExtResource("9_4c57u")
-theme_override_font_sizes/font_size = 60
-text = "Score"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=493526065]
+position = Vector2(640, 360)
+texture = ExtResource("8_efxa6")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2034304605]
 stream = ExtResource("8_5vw27")

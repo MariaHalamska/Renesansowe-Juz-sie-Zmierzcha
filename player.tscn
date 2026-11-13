@@ -41,7 +41,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
-size = Vector2(24, 25.5)
+size = Vector2(11, 10.75)
 
 [node name="player" type="CharacterBody2D" unique_id=839408624]
 script = ExtResource("1_onrkg")
@@ -58,6 +58,6 @@ sprite_frames = SubResource("SpriteFrames_no5bk")
 animation = &"down"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1033025031]
-position = Vector2(2, 2.5)
+position = Vector2(-1, 5.75)
 scale = Vector2(2, 2)
 shape = SubResource("RectangleShape2D_no5bk")

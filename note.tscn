@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://cwdsvix6tnxyb"]
 
-[ext_resource type="Texture2D" uid="uid://dlxgnur1tuyjh" path="res://assets/nuta1.png" id="1_doocs"]
 [ext_resource type="Script" uid="uid://cuthgl30b4u2m" path="res://note.gd" id="1_wn01w"]
 [ext_resource type="Texture2D" uid="uid://cet6jkn4pbbig" path="res://assets/collectednuda.png" id="2_lyp5m"]
 [ext_resource type="Texture2D" uid="uid://dt2v34fcmacay" path="res://assets/empty.png" id="3_eo7dk"]
+[ext_resource type="Texture2D" uid="uid://je1r08vy2sb" path="res://assets/nutki2.png" id="4_eo7dk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4lyw1"]
+atlas = ExtResource("4_eo7dk")
+region = Rect2(240, 0, 60, 200)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_no5bk"]
 animations = [{
@@ -20,7 +24,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_doocs")
+"texture": SubResource("AtlasTexture_4lyw1")
 }],
 "loop": 1,
 "name": &"nuta1",
@@ -28,13 +32,13 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
-size = Vector2(50, 76)
+size = Vector2(68, 98)
 
-[node name="Note" type="Node2D" unique_id=1589986644]
+[node name="polnota" type="Node2D" unique_id=1589986644]
 script = ExtResource("1_wn01w")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=651780336]
-scale = Vector2(0.5, 0.5)
+scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_no5bk")
 animation = &"nuta1"
 
@@ -42,7 +46,7 @@ animation = &"nuta1"
 scale = Vector2(0.5, 0.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=854126087]
-position = Vector2(1, 2)
+position = Vector2(-4, 65)
 shape = SubResource("RectangleShape2D_no5bk")
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

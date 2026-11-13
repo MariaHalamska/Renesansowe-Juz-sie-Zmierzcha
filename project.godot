@@ -14,7 +14,8 @@ config/name="juz-sie-zmierzcha"
 config/description="Game about Wacław z Szamotuł"
 run/main_scene="uid://buquduy7luphu"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-boot_splash/bg_color=Color(0.91196626, 0.42459923, 0.26948825, 1)
+boot_splash/bg_color=Color(0.9529412, 0.91764706, 0.8392157, 1)
+boot_splash/image="uid://dxh12vjf6okjq"
 config/icon="res://icon.svg"
 
 [autoload]
@@ -25,6 +26,7 @@ GameMenager="*uid://x8hyary1liy0"
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
+window/size/borderless=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
