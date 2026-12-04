@@ -18,7 +18,6 @@
 [ext_resource type="AudioStream" uid="uid://dl80iny2sxpqy" path="res://assets/AudioCollect/F4.mp3" id="16_hm1t1"]
 [ext_resource type="PackedScene" uid="uid://747g48spo2lm" path="res://nuty/polnuta_2.tscn" id="17_o4ws0"]
 [ext_resource type="AudioStream" uid="uid://dvp1gu8i7yo86" path="res://assets/AudioCollect/G#4.mp3" id="18_io4cj"]
-[ext_resource type="AudioStream" uid="uid://chk7hq3qlrgdq" path="res://assets/AudioCollect/E4.mp3" id="19_3etf3"]
 
 [node name="Nuty" type="Node2D" unique_id=361100961]
 
@@ -38,12 +37,12 @@ position = Vector2(2089, 5)
 position = Vector2(1770, 5)
 dzwiek = ExtResource("6_ea0h8")
 
-[node name="polnota" parent="." unique_id=1589986644 instance=ExtResource("7_xkwsa")]
-position = Vector2(1842, 5)
-
 [node name="konczacanuta" parent="." unique_id=1921273579 instance=ExtResource("8_nn7wa")]
 position = Vector2(3753, 370)
 dzwiek = ExtResource("13_nn7wa")
+
+[node name="polnota2" parent="." unique_id=1589986644 instance=ExtResource("7_xkwsa")]
+position = Vector2(1879, 7)
 
 [node name="nutazkropka1" parent="." unique_id=1669692534 instance=ExtResource("9_l8pfv")]
 position = Vector2(2489, 5)
@@ -52,7 +51,6 @@ position = Vector2(2489, 5)
 position = Vector2(2653, -1)
 
 [node name="Parallax2D" parent="." unique_id=1813239099 instance=ExtResource("12_o4ws0")]
-visible = false
 repeat_times = 5
 
 [node name="cwiercnuta3" parent="." unique_id=1855193489 instance=ExtResource("4_l0w8h")]
@@ -87,17 +85,15 @@ dzwiek = ExtResource("6_ea0h8")
 position = Vector2(1000, 296)
 dzwiek = ExtResource("16_hm1t1")
 
-[node name="polnuta" parent="." unique_id=1368824633 instance=ExtResource("7_xkwsa")]
-position = Vector2(1400, 314)
-dzwiek = ExtResource("19_3etf3")
+[node name="polnota3" parent="." unique_id=810206245 instance=ExtResource("7_xkwsa")]
+position = Vector2(1400, 322)
 
 [node name="polnuta3" parent="." unique_id=1161792122 instance=ExtResource("17_o4ws0")]
 position = Vector2(1600, 293)
 dzwiek = ExtResource("16_hm1t1")
 
-[node name="polnuta4" parent="." unique_id=2095479492 instance=ExtResource("7_xkwsa")]
-position = Vector2(1800, 314)
-dzwiek = ExtResource("15_tu3qn")
+[node name="polnota4" parent="." unique_id=1825216077 instance=ExtResource("7_xkwsa")]
+position = Vector2(1800, 320)
 
 [node name="calanuta4" parent="." unique_id=442380912 instance=ExtResource("3_773fp")]
 position = Vector2(2000, 223)
