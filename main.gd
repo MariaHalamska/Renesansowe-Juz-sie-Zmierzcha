@@ -1,7 +1,7 @@
 extends Node2D
 @onready var timer = $Timer
 @onready var player = $player
-# Called when the node enters the scene tree for the first time.
+
 func _ready():
 	timer.timeout.connect(_on_game_timer_timeout)
 

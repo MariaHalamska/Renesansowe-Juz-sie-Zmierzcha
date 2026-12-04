@@ -5,10 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="3_bhimr"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="3_t2adt"]
 [ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_xupoq"]
-[ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="5_06rl2"]
 [ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_xupoq"]
+[ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="6_ykci1"]
+[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://ruchome_liscie.tscn" id="7_xupoq"]
 [ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_06rl2"]
-[ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_bhimr"]
+[ext_resource type="Texture2D" uid="uid://ca2sw6fmp1atm" path="res://assets/Napis.png" id="10_ykci1"]
+[ext_resource type="Texture2D" uid="uid://b3bvmjm5vfqbv" path="res://assets/juzsiezmierzchanapis.png" id="11_ykci1"]
 
 [node name="StartScreen" type="Node2D" unique_id=874641324]
 script = ExtResource("1_s4vtk")
@@ -19,9 +21,11 @@ scale = Vector2(1.1536459, 1.1728395)
 texture = ExtResource("2_bhimr")
 
 [node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("3_xupoq")]
+scroll_offset = Vector2(0, 4)
 autoscroll = Vector2(-100, 0)
 
 [node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=397410174]
+visible = false
 clip_children = 1
 texture = ExtResource("3_bhimr")
 offset = Vector2(640, 360)
@@ -42,10 +46,10 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1, 0.905)
 focus_mode = 0
-theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
 theme_override_colors/font_pressed_color = Color(0.6873746, 0.34236702, 0.05621107, 1)
 theme_override_colors/font_hover_color = Color(0.19617814, 0.33467045, 0.25696117, 1)
-theme_override_fonts/font = ExtResource("5_06rl2")
+theme_override_fonts/font = ExtResource("6_ykci1")
 theme_override_font_sizes/font_size = 45
 text = "Graj"
 flat = true
@@ -61,12 +65,16 @@ offset_bottom = 68.0
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_colors/font_pressed_color = Color(0.6838295, 0.13571611, 0.16680667, 1)
 theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
-theme_override_fonts/font = ExtResource("5_06rl2")
+theme_override_fonts/font = ExtResource("6_ykci1")
 theme_override_font_sizes/font_size = 45
 text = "X"
 flat = true
 
+[node name="ruchome_liscie" parent="." unique_id=25390225 instance=ExtResource("7_xupoq")]
+position = Vector2(640, 360)
+
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=2113297428]
+visible = false
 position = Vector2(640, 360)
 texture = ExtResource("6_xupoq")
 
@@ -76,15 +84,26 @@ position = Vector2(614, 390)
 scale = Vector2(0.6875, 0.6875)
 texture = ExtResource("8_06rl2")
 
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=741777781]
+position = Vector2(640, 360)
+texture = ExtResource("10_ykci1")
+
 [node name="Label" type="Label" parent="." unique_id=1019297131]
-offset_left = 377.0
-offset_top = 267.0
-offset_right = 867.0
-offset_bottom = 379.0
-theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
-theme_override_fonts/font = ExtResource("8_bhimr")
+visible = false
+offset_left = 410.0
+offset_top = 279.0
+offset_right = 900.0
+offset_bottom = 391.0
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("6_ykci1")
 theme_override_font_sizes/font_size = 75
 text = "Już się zmierzcha"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469190466]
+visible = false
+position = Vector2(634, 312)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("11_ykci1")
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
