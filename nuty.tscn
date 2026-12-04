@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://bicvy5iq25x1c"]
 
 [ext_resource type="PackedScene" uid="uid://br44qcdunngg5" path="res://nuty/cwiercnuta_2.tscn" id="1_jsmo4"]
+[ext_resource type="PackedScene" uid="uid://dw1d53dfqfpj1" path="res://nuty/polnuta_1.tscn" id="1_l8pfv"]
 [ext_resource type="PackedScene" uid="uid://dq4lybilrvxr7" path="res://nuty/osemka_1.tscn" id="2_j0evn"]
 [ext_resource type="PackedScene" uid="uid://c25j2mcgok14n" path="res://nuty/calanuta_2.tscn" id="3_773fp"]
 [ext_resource type="PackedScene" uid="uid://cwkonlocitc5g" path="res://nuty/cwiercnuta1.tscn" id="4_l0w8h"]
 [ext_resource type="PackedScene" uid="uid://d30068e1g1lct" path="res://nuty/cala_nuta.tscn" id="5_aj7os"]
 [ext_resource type="AudioStream" uid="uid://c81fxpoxefml5" path="res://assets/AudioCollect/G4.mp3" id="6_ea0h8"]
-[ext_resource type="PackedScene" uid="uid://cwdsvix6tnxyb" path="res://nuty/polnuta.tscn" id="7_xkwsa"]
 [ext_resource type="PackedScene" uid="uid://dlohlyl7iy3jr" path="res://nuty/konczacanuta.tscn" id="8_nn7wa"]
 [ext_resource type="PackedScene" uid="uid://c7jb2bxnufkmw" path="res://nuty/nutazkropka_1.tscn" id="9_l8pfv"]
 [ext_resource type="PackedScene" uid="uid://vy7xfm5ct6kw" path="res://nuty/nutazkropka_2.tscn" id="10_tu3qn"]
@@ -18,8 +18,12 @@
 [ext_resource type="AudioStream" uid="uid://dl80iny2sxpqy" path="res://assets/AudioCollect/F4.mp3" id="16_hm1t1"]
 [ext_resource type="PackedScene" uid="uid://747g48spo2lm" path="res://nuty/polnuta_2.tscn" id="17_o4ws0"]
 [ext_resource type="AudioStream" uid="uid://dvp1gu8i7yo86" path="res://assets/AudioCollect/G#4.mp3" id="18_io4cj"]
+[ext_resource type="AudioStream" uid="uid://chk7hq3qlrgdq" path="res://assets/AudioCollect/E4.mp3" id="20_tu3qn"]
 
 [node name="Nuty" type="Node2D" unique_id=361100961]
+
+[node name="polnuta1" parent="." unique_id=322789777 instance=ExtResource("1_l8pfv")]
+position = Vector2(1603, 27)
 
 [node name="cwiercnuta2" parent="." unique_id=155013342 instance=ExtResource("1_jsmo4")]
 position = Vector2(1979, 16)
@@ -40,9 +44,6 @@ dzwiek = ExtResource("6_ea0h8")
 [node name="konczacanuta" parent="." unique_id=1921273579 instance=ExtResource("8_nn7wa")]
 position = Vector2(3753, 370)
 dzwiek = ExtResource("13_nn7wa")
-
-[node name="polnota2" parent="." unique_id=1589986644 instance=ExtResource("7_xkwsa")]
-position = Vector2(1879, 7)
 
 [node name="nutazkropka1" parent="." unique_id=1669692534 instance=ExtResource("9_l8pfv")]
 position = Vector2(2489, 5)
@@ -69,7 +70,7 @@ dzwiek = ExtResource("15_tu3qn")
 position = Vector2(300, 297)
 dzwiek = ExtResource("16_hm1t1")
 
-[node name="polnuta2" parent="." unique_id=322789777 instance=ExtResource("17_o4ws0")]
+[node name="polnuta2" parent="." unique_id=337833462 instance=ExtResource("17_o4ws0")]
 position = Vector2(400, 267)
 dzwiek = ExtResource("6_ea0h8")
 
@@ -85,15 +86,9 @@ dzwiek = ExtResource("6_ea0h8")
 position = Vector2(1000, 296)
 dzwiek = ExtResource("16_hm1t1")
 
-[node name="polnota3" parent="." unique_id=810206245 instance=ExtResource("7_xkwsa")]
-position = Vector2(1400, 322)
-
 [node name="polnuta3" parent="." unique_id=1161792122 instance=ExtResource("17_o4ws0")]
 position = Vector2(1600, 293)
 dzwiek = ExtResource("16_hm1t1")
-
-[node name="polnota4" parent="." unique_id=1825216077 instance=ExtResource("7_xkwsa")]
-position = Vector2(1800, 320)
 
 [node name="calanuta4" parent="." unique_id=442380912 instance=ExtResource("3_773fp")]
 position = Vector2(2000, 223)
@@ -110,6 +105,14 @@ dzwiek = ExtResource("15_tu3qn")
 [node name="przeszkoda1" parent="." unique_id=1068067654 instance=ExtResource("11_hm1t1")]
 position = Vector2(1203, 308)
 scale = Vector2(4.8, 4.8)
+
+[node name="polnuta6" parent="." unique_id=2014717165 instance=ExtResource("1_l8pfv")]
+position = Vector2(1394, 320)
+dzwiek = ExtResource("20_tu3qn")
+
+[node name="polnuta7" parent="." unique_id=1794608326 instance=ExtResource("1_l8pfv")]
+position = Vector2(1800, 318)
+dzwiek = ExtResource("15_tu3qn")
 
 [node name="przeszkoda2" parent="." unique_id=1848285390 instance=ExtResource("11_hm1t1")]
 position = Vector2(1979, 435)
