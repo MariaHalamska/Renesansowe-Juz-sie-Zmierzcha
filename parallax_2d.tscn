@@ -1,15 +1,50 @@
 [gd_scene format=3 uid="uid://cbu4hlstkpqc8"]
 
-[ext_resource type="Texture2D" uid="uid://bnpb0wrh10fb6" path="res://assets/paralax bg.png" id="1_l70dm"]
+[ext_resource type="Texture2D" uid="uid://53gh8840dbkk" path="res://assets/tlo4.png" id="1_2e25c"]
+[ext_resource type="Texture2D" uid="uid://bthjobww6060l" path="res://assets/tlo3.png" id="2_svkel"]
+[ext_resource type="Texture2D" uid="uid://hpdid6l5na4p" path="res://assets/tlo2.png" id="3_ik0qw"]
+[ext_resource type="Texture2D" uid="uid://h8i3si1uqbmr" path="res://assets/tlo1.png" id="4_lsuk6"]
 
 [sub_resource type="GDScript" id="GDScript_l70dm"]
 script/source = "extends Parallax2D
 "
 
 [node name="Parallax2D" type="Parallax2D" unique_id=448825853]
-repeat_size = Vector2(2560, 0)
+repeat_size = Vector2(2559, 0)
 script = SubResource("GDScript_l70dm")
 
-[node name="ParalaxBg" type="Sprite2D" parent="." unique_id=1753882454]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1545372881]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-55, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Parallax2D" unique_id=1753882454]
 position = Vector2(1280, 360)
-texture = ExtResource("1_l70dm")
+texture = ExtResource("1_2e25c")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=2048836411]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-110, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Parallax2D2" unique_id=1268861964]
+position = Vector2(1280, 360)
+texture = ExtResource("2_svkel")
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=390392253]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-165, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Parallax2D3" unique_id=1976276351]
+position = Vector2(1280, 360)
+texture = ExtResource("3_ik0qw")
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1552562718]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-220, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Parallax2D4" unique_id=1750962314]
+position = Vector2(1280, 360)
+texture = ExtResource("4_lsuk6")

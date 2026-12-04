@@ -3,23 +3,22 @@
 [ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://4ejhtm4pg5ol" path="res://main.gd" id="1_kek77"]
-[ext_resource type="Texture2D" uid="uid://w0hpyv7d2udx" path="res://assets/czarnyplatform.png" id="2_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_lquwl"]
 [ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_ycdy4"]
-[ext_resource type="Texture2D" uid="uid://ca0ya331nh0eb" path="res://assets/pieciolinia1.png" id="4_dg77c"]
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="5_4c57u"]
-[ext_resource type="PackedScene" uid="uid://cwdsvix6tnxyb" path="res://note.tscn" id="7_272bh"]
-[ext_resource type="AudioStream" uid="uid://nq8qj821mw3j" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
+[ext_resource type="AudioStream" uid="uid://m5nbce58adve" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
 [ext_resource type="Texture2D" uid="uid://dl6hfjjoxsbuc" path="res://assets/ScoreUI.png" id="8_dg77c"]
 [ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="8_efxa6"]
-[ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="9_4c57u"]
+[ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="12_2cqfq"]
 [ext_resource type="Texture2D" uid="uid://cywllhh7q8oia" path="res://assets/klucz.png" id="12_w48qg"]
+[ext_resource type="Texture2D" uid="uid://53gh8840dbkk" path="res://assets/tlo4.png" id="19_xuqvo"]
+[ext_resource type="Texture2D" uid="uid://bthjobww6060l" path="res://assets/tlo3.png" id="20_qsp4k"]
+[ext_resource type="Texture2D" uid="uid://hpdid6l5na4p" path="res://assets/tlo2.png" id="21_kq58d"]
+[ext_resource type="Texture2D" uid="uid://h8i3si1uqbmr" path="res://assets/tlo1.png" id="22_seu75"]
+[ext_resource type="PackedScene" uid="uid://bicvy5iq25x1c" path="res://nuty.tscn" id="23_ok6jj"]
+[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://ruchome_liscie.tscn" id="146_ibca3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
 size = Vector2(32, 8)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_lgrxv"]
-size = Vector2(1283.5, 129.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dr13a"]
 size = Vector2(1283, 131)
@@ -27,16 +26,40 @@ size = Vector2(1283, 131)
 [node name="main" type="Node2D" unique_id=1259678776]
 script = ExtResource("1_kek77")
 
-[node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=221807768]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665418308]
+
+[node name="ScoreUi" type="Sprite2D" parent="CanvasLayer" unique_id=186950196]
+position = Vector2(246, 57.58)
+scale = Vector2(0.76, 0.76)
+texture = ExtResource("8_dg77c")
+
+[node name="NotesLabel" type="Label" parent="CanvasLayer" unique_id=464818276]
+offset_left = 142.0
+offset_top = 3.5800018
+offset_right = 359.0
+offset_bottom = 92.58
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("12_2cqfq")
+theme_override_font_sizes/font_size = 36
+text = "Zebrane nuty: 100"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Tło" type="Sprite2D" parent="." unique_id=221807768]
 position = Vector2(642, 363.00003)
 scale = Vector2(1.109375, 1.1617901)
 texture = ExtResource("1_1bvp3")
 
 [node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("3_ycdy4")]
-autoscroll = Vector2(-200, 0)
+scroll_offset = Vector2(0, 18)
+autoscroll = Vector2(-240, 0)
+
+[node name="Nuty" parent="." unique_id=361100961 instance=ExtResource("23_ok6jj")]
+position = Vector2(1022, 18)
 
 [node name="pieciolinia" type="Node2D" parent="." unique_id=454423544]
-position = Vector2(759, 208)
+position = Vector2(759, 226)
 
 [node name="platform1" type="StaticBody2D" parent="pieciolinia" unique_id=547060408]
 position = Vector2(-256, -11.999992)
@@ -102,114 +125,82 @@ position = Vector2(0, -11.5)
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
-[node name="platform9" type="StaticBody2D" parent="pieciolinia" unique_id=1001075066]
-position = Vector2(-256, 258.5)
+[node name="platform9" type="StaticBody2D" parent="pieciolinia" unique_id=1882324000]
+position = Vector2(-256, 263)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform9" unique_id=968407074]
-position = Vector2(0, -12.5)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform9" unique_id=83585868]
+position = Vector2(0, -11.5)
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
 [node name="platform10" type="StaticBody2D" parent="pieciolinia" unique_id=403359911]
-visible = false
 position = Vector2(-256, 273)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform10" unique_id=2108123626]
 shape = SubResource("RectangleShape2D_no5bk")
-one_way_collision = true
-
-[node name="blackplatform5" type="Sprite2D" parent="pieciolinia" unique_id=124478079]
-visible = false
-position = Vector2(83.23999, 24.5)
-scale = Vector2(1.24, 1)
-texture = ExtResource("2_0xm2m")
-
-[node name="blackplatform4" type="Sprite2D" parent="pieciolinia" unique_id=1231412878]
-visible = false
-position = Vector2(85.23999, 85.5)
-scale = Vector2(1.24, 1)
-texture = ExtResource("2_0xm2m")
-
-[node name="blackplatform3" type="Sprite2D" parent="pieciolinia" unique_id=281596390]
-visible = false
-position = Vector2(85.23999, 141.5)
-scale = Vector2(1.24, 1)
-texture = ExtResource("2_0xm2m")
-
-[node name="blackplatform2" type="Sprite2D" parent="pieciolinia" unique_id=1541576908]
-visible = false
-position = Vector2(86.23999, 197.5)
-scale = Vector2(1.24, 1)
-texture = ExtResource("2_0xm2m")
-
-[node name="blackplatform1" type="Sprite2D" parent="pieciolinia" unique_id=137716558]
-visible = false
-position = Vector2(87.23999, 249.5)
-scale = Vector2(1.24, 1)
-texture = ExtResource("2_0xm2m")
-
-[node name="Pieciolinia" type="Sprite2D" parent="pieciolinia" unique_id=604916770]
-visible = false
-position = Vector2(68, 151)
-texture = ExtResource("4_dg77c")
-
-[node name="Notes" type="Node2D" parent="." unique_id=1655346959]
-position = Vector2(925, 461)
-
-[node name="Note" parent="Notes" unique_id=557093734 instance=ExtResource("7_272bh")]
-position = Vector2(-221, -174)
-
-[node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1248167245]
-visible = false
-clip_children = 2
-texture = ExtResource("5_4c57u")
-offset = Vector2(640, 360)
-
-[node name="Parallax2D" parent="Clippinglisciestatic" unique_id=448825853 instance=ExtResource("2_lquwl")]
-visible = false
-autoscroll = Vector2(-200, 0)
 
 [node name="player" parent="." unique_id=977608398 instance=ExtResource("1_ig7tw")]
-position = Vector2(502, 311)
-scale = Vector2(2.120001, 2.120001)
-
-[node name="FloorStaticBody2D" type="StaticBody2D" parent="." unique_id=841065897]
-position = Vector2(580, 548)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="FloorStaticBody2D" unique_id=1250026716]
-position = Vector2(60.25, 1.75)
-shape = SubResource("RectangleShape2D_lgrxv")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1665418308]
-
-[node name="ScoreUi" type="Sprite2D" parent="CanvasLayer" unique_id=186950196]
-position = Vector2(256, 63)
-texture = ExtResource("8_dg77c")
-
-[node name="NotesLabel" type="Label" parent="CanvasLayer" unique_id=464818276]
-offset_left = 175.0
-offset_top = 7.0
-offset_right = 310.0
-offset_bottom = 96.0
-theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
-theme_override_fonts/font = ExtResource("9_4c57u")
-theme_override_font_sizes/font_size = 36
-text = "Score: 200"
-horizontal_alignment = 1
-vertical_alignment = 1
+position = Vector2(501, 379)
+scale = Vector2(2.08, 2.08)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=384677379]
-position = Vector2(0, 11.75)
+position = Vector2(0, 29.75)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1630853740]
 position = Vector2(638.5, 62.25)
 shape = SubResource("RectangleShape2D_dr13a")
 
 [node name="Klucz" type="Sprite2D" parent="." unique_id=521763269]
-position = Vector2(343, 350)
+position = Vector2(343, 368)
 texture = ExtResource("12_w48qg")
 
+[node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1248167245]
+clip_children = 2
+position = Vector2(0, 20)
+texture = ExtResource("5_4c57u")
+offset = Vector2(640, 360)
+
+[node name="Parallax2D2" type="Parallax2D" parent="Clippinglisciestatic" unique_id=849475042]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-55, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D2" unique_id=2109914034]
+position = Vector2(1280, 340)
+texture = ExtResource("19_xuqvo")
+
+[node name="Parallax2D3" type="Parallax2D" parent="Clippinglisciestatic" unique_id=489166161]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-110, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D3" unique_id=1963136833]
+position = Vector2(1280, 340)
+texture = ExtResource("20_qsp4k")
+
+[node name="Parallax2D4" type="Parallax2D" parent="Clippinglisciestatic" unique_id=968608067]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-165, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D4" unique_id=963175815]
+position = Vector2(1280, 340)
+texture = ExtResource("21_kq58d")
+
+[node name="Parallax2D5" type="Parallax2D" parent="Clippinglisciestatic" unique_id=626447332]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-220, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D5" unique_id=1096752493]
+position = Vector2(1280, 340)
+texture = ExtResource("22_seu75")
+
+[node name="ruchomeLiscie" parent="." unique_id=236898343 instance=ExtResource("146_ibca3")]
+position = Vector2(640, 380)
+
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=493526065]
+visible = false
 position = Vector2(640, 360)
 texture = ExtResource("8_efxa6")
 
@@ -218,6 +209,6 @@ stream = ExtResource("8_5vw27")
 autoplay = true
 
 [node name="Timer" type="Timer" parent="." unique_id=1317715745]
-wait_time = 10.0
+wait_time = 20.0
 one_shot = true
 autostart = true

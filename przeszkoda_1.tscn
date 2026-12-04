@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://b6uwqw3njy2b1"]
+
+[ext_resource type="Script" uid="uid://dmtm25nk0uf1" path="res://przeszkoda_1.gd" id="1_28bnr"]
+[ext_resource type="Texture2D" uid="uid://d23mx0muk0wvq" path="res://assets/przeszkoda1/1.png" id="2_ibx1f"]
+[ext_resource type="Texture2D" uid="uid://c7tunfahyg7p2" path="res://assets/przeszkoda1/2.png" id="3_63rbb"]
+[ext_resource type="Texture2D" uid="uid://024akauepwg2" path="res://assets/przeszkoda1/3.png" id="4_mwc6k"]
+[ext_resource type="Texture2D" uid="uid://c284q8g8txjh4" path="res://assets/przeszkoda1/4.png" id="5_dvtfl"]
+[ext_resource type="Texture2D" uid="uid://o6jk0xksx6ku" path="res://assets/przeszkoda1/5.png" id="6_yho6m"]
+[ext_resource type="Texture2D" uid="uid://drawhrpkj5o4u" path="res://assets/przeszkoda1/6.png" id="7_lnfds"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_no5bk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ibx1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_63rbb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mwc6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dvtfl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yho6m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lnfds")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 9.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
+
+[node name="przeszkoda1" type="Node2D" unique_id=1068067654]
+script = ExtResource("1_28bnr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=822156287]
+position = Vector2(0, -1)
+scale = Vector2(0.14218749, 0.14218749)
+sprite_frames = SubResource("SpriteFrames_no5bk")
+frame = 1
+frame_progress = 0.7844234
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="AnimatedSprite2D" unique_id=1686208108]
+position = Vector2(-9.999999, -48.749996)
+scale = Vector2(1.2499999, 1.2499999)
+rect = Rect2(-48.26375, -10, 112.5275, 110.89012)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=325741493]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1506723663]
+shape = SubResource("RectangleShape2D_no5bk")
+
+[connection signal="screen_entered" from="AnimatedSprite2D/VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_entered"]

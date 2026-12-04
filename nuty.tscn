@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://bicvy5iq25x1c"]
+
+[ext_resource type="PackedScene" uid="uid://br44qcdunngg5" path="res://nuty/cwiercnuta_2.tscn" id="1_jsmo4"]
+[ext_resource type="PackedScene" uid="uid://dq4lybilrvxr7" path="res://nuty/osemka_1.tscn" id="2_j0evn"]
+[ext_resource type="PackedScene" uid="uid://c25j2mcgok14n" path="res://nuty/calanuta_2.tscn" id="3_773fp"]
+[ext_resource type="PackedScene" uid="uid://cwkonlocitc5g" path="res://nuty/cwiercnuta1.tscn" id="4_l0w8h"]
+[ext_resource type="PackedScene" uid="uid://d30068e1g1lct" path="res://nuty/cala_nuta.tscn" id="5_aj7os"]
+[ext_resource type="AudioStream" uid="uid://c81fxpoxefml5" path="res://assets/AudioCollect/G4.mp3" id="6_ea0h8"]
+[ext_resource type="PackedScene" uid="uid://cwdsvix6tnxyb" path="res://nuty/polnuta.tscn" id="7_xkwsa"]
+[ext_resource type="PackedScene" uid="uid://dlohlyl7iy3jr" path="res://nuty/konczacanuta.tscn" id="8_nn7wa"]
+[ext_resource type="PackedScene" uid="uid://c7jb2bxnufkmw" path="res://nuty/nutazkropka_1.tscn" id="9_l8pfv"]
+[ext_resource type="PackedScene" uid="uid://vy7xfm5ct6kw" path="res://nuty/nutazkropka_2.tscn" id="10_tu3qn"]
+[ext_resource type="PackedScene" uid="uid://b6uwqw3njy2b1" path="res://przeszkoda_1.tscn" id="11_hm1t1"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="12_o4ws0"]
+[ext_resource type="AudioStream" uid="uid://dd831yo0uul16" path="res://assets/AudioCollect/C4.mp3" id="13_nn7wa"]
+[ext_resource type="AudioStream" uid="uid://bomx8ky3ycw26" path="res://assets/AudioCollect/D4.mp3" id="14_l8pfv"]
+[ext_resource type="AudioStream" uid="uid://ca5oqwh3j1rxr" path="res://assets/AudioCollect/D#4.mp3" id="15_tu3qn"]
+[ext_resource type="AudioStream" uid="uid://dl80iny2sxpqy" path="res://assets/AudioCollect/F4.mp3" id="16_hm1t1"]
+[ext_resource type="PackedScene" uid="uid://747g48spo2lm" path="res://nuty/polnuta_2.tscn" id="17_o4ws0"]
+[ext_resource type="AudioStream" uid="uid://dvp1gu8i7yo86" path="res://assets/AudioCollect/G#4.mp3" id="18_io4cj"]
+[ext_resource type="AudioStream" uid="uid://chk7hq3qlrgdq" path="res://assets/AudioCollect/E4.mp3" id="19_3etf3"]
+
+[node name="Nuty" type="Node2D" unique_id=361100961]
+
+[node name="cwiercnuta2" parent="." unique_id=155013342 instance=ExtResource("1_jsmo4")]
+position = Vector2(1979, 16)
+
+[node name="Osemka1" parent="." unique_id=882096998 instance=ExtResource("2_j0evn")]
+position = Vector2(2187, 5)
+
+[node name="calanuta2" parent="." unique_id=1519968992 instance=ExtResource("3_773fp")]
+position = Vector2(2326, 5)
+
+[node name="cwiercnuta" parent="." unique_id=2105919273 instance=ExtResource("4_l0w8h")]
+position = Vector2(2089, 5)
+
+[node name="cala_nuta" parent="." unique_id=2093218513 instance=ExtResource("5_aj7os")]
+position = Vector2(1770, 5)
+dzwiek = ExtResource("6_ea0h8")
+
+[node name="polnota" parent="." unique_id=1589986644 instance=ExtResource("7_xkwsa")]
+position = Vector2(1842, 5)
+
+[node name="konczacanuta" parent="." unique_id=1921273579 instance=ExtResource("8_nn7wa")]
+position = Vector2(3753, 370)
+dzwiek = ExtResource("13_nn7wa")
+
+[node name="nutazkropka1" parent="." unique_id=1669692534 instance=ExtResource("9_l8pfv")]
+position = Vector2(2489, 5)
+
+[node name="nutazkropka2" parent="." unique_id=1180937570 instance=ExtResource("10_tu3qn")]
+position = Vector2(2653, -1)
+
+[node name="Parallax2D" parent="." unique_id=1813239099 instance=ExtResource("12_o4ws0")]
+visible = false
+repeat_times = 5
+
+[node name="cwiercnuta3" parent="." unique_id=1855193489 instance=ExtResource("4_l0w8h")]
+position = Vector2(0, 363)
+dzwiek = ExtResource("13_nn7wa")
+
+[node name="cwiercnuta4" parent="." unique_id=1444311821 instance=ExtResource("4_l0w8h")]
+position = Vector2(100, 342)
+dzwiek = ExtResource("14_l8pfv")
+
+[node name="cwiercnuta5" parent="." unique_id=1406826466 instance=ExtResource("1_jsmo4")]
+position = Vector2(200, 318)
+dzwiek = ExtResource("15_tu3qn")
+
+[node name="cwiercnuta6" parent="." unique_id=973371716 instance=ExtResource("1_jsmo4")]
+position = Vector2(300, 297)
+dzwiek = ExtResource("16_hm1t1")
+
+[node name="polnuta2" parent="." unique_id=322789777 instance=ExtResource("17_o4ws0")]
+position = Vector2(400, 267)
+dzwiek = ExtResource("6_ea0h8")
+
+[node name="nutazkropka3" parent="." unique_id=1465122845 instance=ExtResource("10_tu3qn")]
+position = Vector2(600, 245)
+dzwiek = ExtResource("18_io4cj")
+
+[node name="cwiercnuta7" parent="." unique_id=400880323 instance=ExtResource("1_jsmo4")]
+position = Vector2(900, 266)
+dzwiek = ExtResource("6_ea0h8")
+
+[node name="calanuta3" parent="." unique_id=1692837649 instance=ExtResource("3_773fp")]
+position = Vector2(1000, 296)
+dzwiek = ExtResource("16_hm1t1")
+
+[node name="polnuta" parent="." unique_id=1368824633 instance=ExtResource("7_xkwsa")]
+position = Vector2(1400, 314)
+dzwiek = ExtResource("19_3etf3")
+
+[node name="polnuta3" parent="." unique_id=1161792122 instance=ExtResource("17_o4ws0")]
+position = Vector2(1600, 293)
+dzwiek = ExtResource("16_hm1t1")
+
+[node name="polnuta4" parent="." unique_id=2095479492 instance=ExtResource("7_xkwsa")]
+position = Vector2(1800, 314)
+dzwiek = ExtResource("15_tu3qn")
+
+[node name="calanuta4" parent="." unique_id=442380912 instance=ExtResource("3_773fp")]
+position = Vector2(2000, 223)
+dzwiek = ExtResource("18_io4cj")
+
+[node name="cala_nuta2" parent="." unique_id=337771636 instance=ExtResource("5_aj7os")]
+position = Vector2(2400, 253)
+dzwiek = ExtResource("6_ea0h8")
+
+[node name="calanuta5" parent="." unique_id=1703358055 instance=ExtResource("3_773fp")]
+position = Vector2(3200, 321)
+dzwiek = ExtResource("15_tu3qn")
+
+[node name="przeszkoda1" parent="." unique_id=1068067654 instance=ExtResource("11_hm1t1")]
+position = Vector2(1203, 308)
+scale = Vector2(4.8, 4.8)
+
+[node name="przeszkoda2" parent="." unique_id=1848285390 instance=ExtResource("11_hm1t1")]
+position = Vector2(1979, 435)
+scale = Vector2(4.8, 4.8)
+
+[node name="przeszkoda3" parent="." unique_id=1432189626 instance=ExtResource("11_hm1t1")]
+position = Vector2(2666, 331)
+scale = Vector2(4.9, 4.9)
+
+[node name="przeszkoda4" parent="." unique_id=218782744 instance=ExtResource("11_hm1t1")]
+position = Vector2(3057, 256)
+scale = Vector2(4.8, 4.8)

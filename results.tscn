@@ -3,10 +3,11 @@
 [ext_resource type="Script" uid="uid://xkrg7jqjedb5" path="res://results.gd" id="1_amp1b"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_mabgl"]
 [ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="2_qhdta"]
-[ext_resource type="FontFile" uid="uid://hg4tim2u53u5" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Regular.ttf" id="3_vys4n"]
+[ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="3_n2gsa"]
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="4_qhdta"]
 [ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="6_0gb23"]
 [ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_n2gsa"]
+[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://ruchome_liscie.tscn" id="7_n2gsa"]
 [ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_qhdta"]
 [ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_vys4n"]
 
@@ -22,18 +23,18 @@ texture = ExtResource("2_qhdta")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 515.0
+offset_left = 460.0
 offset_top = 339.0
-offset_right = 651.00006
+offset_right = 755.0
 offset_bottom = 415.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_colors/font_pressed_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
 theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
-theme_override_fonts/font = ExtResource("3_vys4n")
+theme_override_fonts/font = ExtResource("3_n2gsa")
 theme_override_font_sizes/font_size = 45
-text = "Restart"
+text = "Zagraj ponownie"
 flat = true
 
 [node name="QuitButton" type="Button" parent="." unique_id=1504741726]
@@ -47,20 +48,20 @@ offset_bottom = 77.0
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
 theme_override_colors/font_pressed_color = Color(0.6862745, 0.34117648, 0.05490196, 1)
 theme_override_colors/font_hover_color = Color(0.19607843, 0.33333334, 0.25882354, 1)
-theme_override_fonts/font = ExtResource("3_vys4n")
+theme_override_fonts/font = ExtResource("3_n2gsa")
 theme_override_font_sizes/font_size = 45
 text = "X"
 flat = true
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=497090564]
-offset_left = 474.0
-offset_top = 237.0
-offset_right = 709.0
-offset_bottom = 347.0
+offset_left = 447.0
+offset_top = 246.0
+offset_right = 817.0
+offset_bottom = 356.0
 theme_override_colors/font_color = Color(0.1764706, 0.3019608, 0.4745098, 1)
-theme_override_fonts/font = ExtResource("3_vys4n")
+theme_override_fonts/font = ExtResource("3_n2gsa")
 theme_override_font_sizes/font_size = 60
-text = "Score: 200"
+text = "Zebrane nuty: 200"
 
 [node name="Clippinglisciestatic" type="Sprite2D" parent="." unique_id=1709263832]
 clip_children = 1
@@ -74,7 +75,11 @@ autoscroll = Vector2(-100, 0)
 [node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("6_0gb23")]
 autoscroll = Vector2(-100, 0)
 
+[node name="ruchome_liscie" parent="." unique_id=25390225 instance=ExtResource("7_n2gsa")]
+position = Vector2(640, 360)
+
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=1204373602]
+visible = false
 position = Vector2(640, 360)
 texture = ExtResource("6_n2gsa")
 

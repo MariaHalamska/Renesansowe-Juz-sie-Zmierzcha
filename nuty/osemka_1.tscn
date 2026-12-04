@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://dq4lybilrvxr7"]
+
+[ext_resource type="Script" uid="uid://dnejx3jynqv38" path="res://nuty/osemka_1.gd" id="1_g417k"]
+[ext_resource type="Texture2D" uid="uid://c3vq0e80hgeai" path="res://assets/Nuty Animacje/OsemkaZNIK/OsemkaZNIK_00043.png" id="2_nt2rt"]
+[ext_resource type="Texture2D" uid="uid://bwqsx8qg85p5f" path="res://assets/Nuty Animacje/OsemkaZNIK/OsemkaZNIK_00044.png" id="3_qomgg"]
+[ext_resource type="Texture2D" uid="uid://d06xlhy1x4prd" path="res://assets/Nuty Animacje/OsemkaZNIK/OsemkaZNIK_00045.png" id="4_17i7b"]
+[ext_resource type="Texture2D" uid="uid://c2835wmmswi3o" path="res://assets/Nuty Animacje/Osemka/Osemka_00000.png" id="4_ikqhh"]
+[ext_resource type="Texture2D" uid="uid://c2ccw25tvgn1n" path="res://assets/Nuty Animacje/OsemkaZNIK/OsemkaZNIK_00046.png" id="5_e30dp"]
+[ext_resource type="Texture2D" uid="uid://bhyeqseung0gm" path="res://assets/Nuty Animacje/Osemka/Osemka_00001.png" id="5_ml2dn"]
+[ext_resource type="Texture2D" uid="uid://d4jvwomh6574g" path="res://assets/Nuty Animacje/OsemkaZNIK/OsemkaZNIK_00047.png" id="6_ingac"]
+[ext_resource type="Texture2D" uid="uid://bvn5ykoore6a3" path="res://assets/Nuty Animacje/Osemka/Osemka_00002.png" id="6_ohpvu"]
+[ext_resource type="Texture2D" uid="uid://yb463i7511ku" path="res://assets/Nuty Animacje/Osemka/Osemka_00003.png" id="7_nt2rt"]
+[ext_resource type="Texture2D" uid="uid://bv4ltiwp4nfju" path="res://assets/Nuty Animacje/Osemka/Osemka_00004.png" id="8_qomgg"]
+[ext_resource type="Texture2D" uid="uid://j6ioeebe81kh" path="res://assets/Nuty Animacje/Osemka/Osemka_00005.png" id="9_17i7b"]
+[ext_resource type="Texture2D" uid="uid://nd20jpfn1fdr" path="res://assets/Nuty Animacje/Osemka/Osemka_00006.png" id="10_e30dp"]
+[ext_resource type="Texture2D" uid="uid://caxtf0wonx6pr" path="res://assets/Nuty Animacje/Osemka/Osemka_00007.png" id="11_ingac"]
+[ext_resource type="Texture2D" uid="uid://bcgj7hwpj32tx" path="res://assets/Nuty Animacje/Osemka/Osemka_00008.png" id="12_0ajns"]
+[ext_resource type="Texture2D" uid="uid://d1vj76an82b1p" path="res://assets/Nuty Animacje/Osemka/Osemka_00009.png" id="13_wplp6"]
+[ext_resource type="Texture2D" uid="uid://dylassiwv6vb2" path="res://assets/Nuty Animacje/Osemka/Osemka_00010.png" id="14_81b1k"]
+[ext_resource type="Texture2D" uid="uid://d2dh5q0fqvp4j" path="res://assets/Nuty Animacje/Osemka/Osemka_00011.png" id="15_tld7o"]
+[ext_resource type="Texture2D" uid="uid://x6wyneg81row" path="res://assets/Nuty Animacje/Osemka/Osemka_00012.png" id="16_dpap4"]
+[ext_resource type="Texture2D" uid="uid://ciylw27feip7u" path="res://assets/Nuty Animacje/Osemka/Osemka_00013.png" id="17_4c7rq"]
+[ext_resource type="Texture2D" uid="uid://c6dlv77egpk3h" path="res://assets/Nuty Animacje/Osemka/Osemka_00014.png" id="18_57ov8"]
+[ext_resource type="Texture2D" uid="uid://cs1bl6vd868kd" path="res://assets/Nuty Animacje/Osemka/Osemka_00015.png" id="19_bj35g"]
+[ext_resource type="Texture2D" uid="uid://oybdqdhd2i0r" path="res://assets/Nuty Animacje/Osemka/Osemka_00016.png" id="20_fg0a7"]
+[ext_resource type="Texture2D" uid="uid://u8g3dq2pkkye" path="res://assets/Nuty Animacje/Osemka/Osemka_00017.png" id="21_4expj"]
+[ext_resource type="Texture2D" uid="uid://dy3i3ggvg0u2e" path="res://assets/Nuty Animacje/Osemka/Osemka_00018.png" id="22_bes87"]
+[ext_resource type="Texture2D" uid="uid://c4d76qt432kbx" path="res://assets/Nuty Animacje/Osemka/Osemka_00019.png" id="23_rwad8"]
+[ext_resource type="Texture2D" uid="uid://c3oidcpoy7pqb" path="res://assets/Nuty Animacje/Osemka/Osemka_00020.png" id="24_nlord"]
+[ext_resource type="Texture2D" uid="uid://jkghlvnvx0sb" path="res://assets/Nuty Animacje/Osemka/Osemka_00021.png" id="25_540o6"]
+[ext_resource type="Texture2D" uid="uid://dan5885cf8iwn" path="res://assets/Nuty Animacje/Osemka/Osemka_00022.png" id="26_y2ttn"]
+[ext_resource type="Texture2D" uid="uid://lrmd0mkqtr5y" path="res://assets/Nuty Animacje/Osemka/Osemka_00023.png" id="27_cdcs7"]
+[ext_resource type="Texture2D" uid="uid://68hmqeiv6cgc" path="res://assets/Nuty Animacje/Osemka/Osemka_00024.png" id="28_5ctra"]
+[ext_resource type="Texture2D" uid="uid://bx3c6p4ivu71d" path="res://assets/Nuty Animacje/Osemka/Osemka_00025.png" id="29_6vxnb"]
+[ext_resource type="Texture2D" uid="uid://dgnq0tfsf4viw" path="res://assets/Nuty Animacje/Osemka/Osemka_00026.png" id="30_qnioh"]
+[ext_resource type="Texture2D" uid="uid://dt6g8fxtcx880" path="res://assets/Nuty Animacje/Osemka/Osemka_00027.png" id="31_f3o7m"]
+[ext_resource type="Texture2D" uid="uid://bbb64ycw7nm2g" path="res://assets/Nuty Animacje/Osemka/Osemka_00028.png" id="32_s205c"]
+[ext_resource type="Texture2D" uid="uid://b63bqjvf5bkk2" path="res://assets/Nuty Animacje/Osemka/Osemka_00029.png" id="33_ouotg"]
+[ext_resource type="Texture2D" uid="uid://drdnehgmeq1nc" path="res://assets/Nuty Animacje/Osemka/Osemka_00030.png" id="34_trsqp"]
+[ext_resource type="Texture2D" uid="uid://bg5fvcr6ymmr6" path="res://assets/Nuty Animacje/Osemka/Osemka_00031.png" id="35_xrnbk"]
+[ext_resource type="Texture2D" uid="uid://dyewit1axcrh3" path="res://assets/Nuty Animacje/Osemka/Osemka_00032.png" id="36_3yj26"]
+[ext_resource type="Texture2D" uid="uid://cxtoegvk5p6rb" path="res://assets/Nuty Animacje/Osemka/Osemka_00033.png" id="37_beded"]
+[ext_resource type="Texture2D" uid="uid://b7kmwxqo11rco" path="res://assets/Nuty Animacje/Osemka/Osemka_00034.png" id="38_anuo1"]
+[ext_resource type="Texture2D" uid="uid://d253ldmvn6ton" path="res://assets/Nuty Animacje/Osemka/Osemka_00035.png" id="39_4qchs"]
+[ext_resource type="Texture2D" uid="uid://m4wtc8fx0dct" path="res://assets/Nuty Animacje/Osemka/Osemka_00036.png" id="40_ix2es"]
+[ext_resource type="Texture2D" uid="uid://drbmd5iu2vdwf" path="res://assets/Nuty Animacje/Osemka/Osemka_00037.png" id="41_a2aka"]
+[ext_resource type="Texture2D" uid="uid://dmqjrpwqd2s5f" path="res://assets/Nuty Animacje/Osemka/Osemka_00038.png" id="42_btnpy"]
+[ext_resource type="Texture2D" uid="uid://cbbrpkqtf7l8g" path="res://assets/Nuty Animacje/Osemka/Osemka_00039.png" id="43_rtmq7"]
+[ext_resource type="Texture2D" uid="uid://cy1t8tnk6n0wh" path="res://assets/Nuty Animacje/Osemka/Osemka_00040.png" id="44_3bipd"]
+[ext_resource type="Texture2D" uid="uid://b8dhqq70c8yqo" path="res://assets/Nuty Animacje/Osemka/Osemka_00041.png" id="45_pcljw"]
+[ext_resource type="Texture2D" uid="uid://cvxxdi56c7i8f" path="res://assets/Nuty Animacje/Osemka/Osemka_00042.png" id="46_8rwk8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s1jrb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_nt2rt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qomgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_17i7b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e30dp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ingac")
+}],
+"loop": 0,
+"name": &"collected",
+"speed": 25.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ikqhh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ml2dn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ohpvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nt2rt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_qomgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_17i7b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_e30dp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ingac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0ajns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wplp6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_81b1k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_tld7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_dpap4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4c7rq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_57ov8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bj35g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fg0a7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_4expj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_bes87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_rwad8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_nlord")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_540o6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_y2ttn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_cdcs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_5ctra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_6vxnb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_qnioh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_f3o7m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_s205c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ouotg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_trsqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_xrnbk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_3yj26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_beded")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_anuo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_4qchs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_ix2es")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_a2aka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_btnpy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_rtmq7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_3bipd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_pcljw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_8rwk8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 25.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rnpcr"]
+size = Vector2(68, 98)
+
+[node name="Osemka1" type="Node2D" unique_id=882096998]
+script = ExtResource("1_g417k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=462613087]
+position = Vector2(0, -4)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_s1jrb")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="AnimatedSprite2D" unique_id=1170223798]
+position = Vector2(-10, -55)
+scale = Vector2(1.2499999, 1.2499999)
+rect = Rect2(-10, -10, 32, 118)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=715896530]
+scale = Vector2(0.5, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1830375977]
+position = Vector2(-4, 65)
+shape = SubResource("RectangleShape2D_rnpcr")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1052625995]
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="screen_entered" from="AnimatedSprite2D/VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

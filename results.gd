@@ -3,7 +3,7 @@ extends Node2D
 @onready var score_label = $ScoreLabel
 
 func _ready():
-	score_label.text = "Your score: " + str(GameMenager.final_score)
+	score_label.text = "Zebrane nuty: " + str(GameMenager.final_score)
 
 
 func _on_button_pressed() -> void:
