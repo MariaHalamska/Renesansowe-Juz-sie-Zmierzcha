@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3bvmjm5vfqbv"
-path="res://.godot/imported/juzsiezmierzchanapis.png-3c04d8bf85a8cbc4c2d08c674602e8ec.ctex"
+uid="uid://bycfi6f8jfcsa"
+path="res://.godot/imported/liscie2.png-3e7b6e1653a4bf61dc494c691ee96fc6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/juzsiezmierzchanapis.png"
-dest_files=["res://.godot/imported/juzsiezmierzchanapis.png-3c04d8bf85a8cbc4c2d08c674602e8ec.ctex"]
+source_file="res://assets/liscie2.png"
+dest_files=["res://.godot/imported/liscie2.png-3e7b6e1653a4bf61dc494c691ee96fc6.ctex"]
 
 [params]
 

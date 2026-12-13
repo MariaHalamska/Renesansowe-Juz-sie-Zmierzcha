@@ -221,7 +221,8 @@ script = ExtResource("1_f2ovg")
 position = Vector2(3.0000002, 70.00001)
 scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_kunj0")
-animation = &"collected"
+frame = 33
+frame_progress = 0.87516946
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="AnimatedSprite2D" unique_id=1460531751]
 position = Vector2(-10, -61.250008)

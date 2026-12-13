@@ -1,15 +1,16 @@
 [gd_scene format=3 uid="uid://oi0ghkw3marm"]
 
-[ext_resource type="Script" uid="uid://xkrg7jqjedb5" path="res://results.gd" id="1_amp1b"]
-[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="2_mabgl"]
+[ext_resource type="Script" uid="uid://xkrg7jqjedb5" path="res://scripts/results.gd" id="1_amp1b"]
+[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://scenes/parallax_2d.tscn" id="2_mabgl"]
 [ext_resource type="Texture2D" uid="uid://eduieot48rjw" path="res://assets/bgtlo.png" id="2_n2gsa"]
 [ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="3_n2gsa"]
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="4_qhdta"]
-[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="6_0gb23"]
-[ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_n2gsa"]
-[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://ruchome_liscie.tscn" id="7_n2gsa"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://scenes/piecioliniaParalax.tscn" id="6_0gb23"]
+[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://scenes/ruchome_liscie.tscn" id="7_n2gsa"]
+[ext_resource type="Texture2D" uid="uid://bycfi6f8jfcsa" path="res://assets/liscie2.png" id="8_6uev3"]
 [ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_qhdta"]
 [ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_vys4n"]
+[ext_resource type="Texture2D" uid="uid://1m6ws3vsqfch" path="res://assets/liscie3.png" id="9_00qb5"]
 
 [node name="results" type="Node2D" unique_id=827535749]
 script = ExtResource("1_amp1b")
@@ -77,12 +78,17 @@ scroll_offset = Vector2(0, -8)
 autoscroll = Vector2(-100, 0)
 
 [node name="ruchome_liscie" parent="." unique_id=25390225 instance=ExtResource("7_n2gsa")]
-position = Vector2(640, 336)
+visible = false
+position = Vector2(640, 337)
 
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=1204373602]
 visible = false
-position = Vector2(640, 360)
-texture = ExtResource("6_n2gsa")
+position = Vector2(640, 337)
+texture = ExtResource("8_6uev3")
+
+[node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=1840826392]
+position = Vector2(640, 337)
+texture = ExtResource("9_00qb5")
 
 [node name="Juzsiezmierchatytul" type="Sprite2D" parent="." unique_id=1630182050]
 visible = false

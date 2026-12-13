@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://buquduy7luphu"]
 
-[ext_resource type="Script" uid="uid://cgwkga8cpc4jx" path="res://StartScreen.gd" id="1_s4vtk"]
+[ext_resource type="Script" uid="uid://cgwkga8cpc4jx" path="res://scripts/StartScreen.gd" id="1_s4vtk"]
 [ext_resource type="Texture2D" uid="uid://eduieot48rjw" path="res://assets/bgtlo.png" id="2_ykci1"]
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="3_bhimr"]
-[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://parallax_2d.tscn" id="3_t2adt"]
-[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_xupoq"]
+[ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://scenes/parallax_2d.tscn" id="3_t2adt"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://scenes/piecioliniaParalax.tscn" id="3_xupoq"]
 [ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_xupoq"]
 [ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="6_ykci1"]
-[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://ruchome_liscie.tscn" id="7_xupoq"]
+[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://scenes/ruchome_liscie.tscn" id="7_xupoq"]
 [ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_06rl2"]
 [ext_resource type="Texture2D" uid="uid://ca2sw6fmp1atm" path="res://assets/Napis.png" id="10_ykci1"]
 [ext_resource type="Texture2D" uid="uid://b3bvmjm5vfqbv" path="res://assets/juzsiezmierzchanapis.png" id="11_ykci1"]
@@ -15,9 +15,14 @@
 [node name="StartScreen" type="Node2D" unique_id=874641324]
 script = ExtResource("1_s4vtk")
 
+[node name="tlo2" type="Sprite2D" parent="." unique_id=547402462]
+position = Vector2(645, 1217)
+scale = Vector2(1.1696645, 1.3755525)
+texture = ExtResource("2_ykci1")
+
 [node name="tlo" type="Sprite2D" parent="." unique_id=588830654]
-position = Vector2(640, 347)
-scale = Vector2(1.1536459, 1.1728395)
+position = Vector2(593.83325, 347)
+scale = Vector2(1.0815103, 1.1728395)
 texture = ExtResource("2_ykci1")
 
 [node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("3_xupoq")]
@@ -103,6 +108,9 @@ visible = false
 position = Vector2(634, 312)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("11_ykci1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1009340305]
+offset = Vector2(640, 360)
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
