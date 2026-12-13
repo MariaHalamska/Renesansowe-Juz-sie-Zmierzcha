@@ -5,19 +5,32 @@
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="3_bhimr"]
 [ext_resource type="PackedScene" uid="uid://cbu4hlstkpqc8" path="res://scenes/parallax_2d.tscn" id="3_t2adt"]
 [ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://scenes/piecioliniaParalax.tscn" id="3_xupoq"]
-[ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="6_xupoq"]
 [ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="6_ykci1"]
 [ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://scenes/ruchome_liscie.tscn" id="7_xupoq"]
-[ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_06rl2"]
+[ext_resource type="Texture2D" uid="uid://dacsxc3c7wslp" path="res://assets/atrzalka.png" id="8_l8krj"]
+[ext_resource type="Texture2D" uid="uid://b2412tu4oswak" path="res://assets/atrzalka2.png" id="9_qxr5m"]
 [ext_resource type="Texture2D" uid="uid://ca2sw6fmp1atm" path="res://assets/Napis.png" id="10_ykci1"]
-[ext_resource type="Texture2D" uid="uid://b3bvmjm5vfqbv" path="res://assets/juzsiezmierzchanapis.png" id="11_ykci1"]
+[ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://scenes/player.tscn" id="12_8ltf8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_no5bk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_l8krj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qxr5m")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="StartScreen" type="Node2D" unique_id=874641324]
 script = ExtResource("1_s4vtk")
 
 [node name="tlo2" type="Sprite2D" parent="." unique_id=547402462]
-position = Vector2(645, 1217)
-scale = Vector2(1.1696645, 1.3755525)
+position = Vector2(640, 1085)
 texture = ExtResource("2_ykci1")
 
 [node name="tlo" type="Sprite2D" parent="." unique_id=588830654]
@@ -77,40 +90,72 @@ flat = true
 [node name="ruchome_liscie" parent="." unique_id=25390225 instance=ExtResource("7_xupoq")]
 position = Vector2(640, 356)
 
-[node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=2113297428]
-visible = false
-position = Vector2(640, 360)
-texture = ExtResource("6_xupoq")
+[node name="Label2" type="Label" parent="." unique_id=1253479021]
+offset_left = 381.0
+offset_top = 871.0
+offset_right = 1234.0
+offset_bottom = 1072.0
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("6_ykci1")
+theme_override_font_sizes/font_size = 36
+text = "Już się zmierzcha to gra bazująca na stylistyce renesansowej.
+Głównym bohaterem jest najpopularniejszy muzyk przed Chopinem.
+Wacław z Szamotuł 
+Pieśń już się zmierzcha, której jest autorem cośtam coś
+Informacje 
+urodzony w Szamotułach data
+napisał tyle pieśni ale większość spalili 
+Maria Halamska 2026"
 
-[node name="Juzsiezmierchatytul" type="Sprite2D" parent="." unique_id=580475014]
-visible = false
-position = Vector2(614, 390)
-scale = Vector2(0.6875, 0.6875)
-texture = ExtResource("8_06rl2")
+[node name="Label" type="Label" parent="." unique_id=1515656113]
+offset_left = 90.0
+offset_top = 792.0
+offset_right = 210.0
+offset_bottom = 863.0
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("6_ykci1")
+theme_override_font_sizes/font_size = 54
+text = "O grze"
+
+[node name="ArrowDown" type="TextureButton" parent="." unique_id=777887570]
+custom_minimum_size = Vector2(64, 64)
+offset_left = 1200.0
+offset_top = 618.0
+offset_right = 1295.0
+offset_bottom = 775.0
+scale = Vector2(0.5600098, 0.5600098)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ArrowDown" unique_id=373019592]
+position = Vector2(41.070713, 73.21301)
+sprite_frames = SubResource("SpriteFrames_no5bk")
+autoplay = "default"
+
+[node name="ArrowUp" type="TextureButton" parent="." unique_id=1521620588]
+custom_minimum_size = Vector2(64, 64)
+offset_left = 1207.0
+offset_top = 1333.0
+offset_right = 1302.0
+offset_bottom = 1490.0
+scale = Vector2(0.5199976, 0.5199976)
+flip_v = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ArrowUp" unique_id=483222128]
+position = Vector2(46.154057, 65.38492)
+rotation = -3.120952
+sprite_frames = SubResource("SpriteFrames_no5bk")
+autoplay = "default"
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=741777781]
 position = Vector2(640, 347)
 texture = ExtResource("10_ykci1")
 
-[node name="Label" type="Label" parent="." unique_id=1019297131]
-visible = false
-offset_left = 410.0
-offset_top = 279.0
-offset_right = 900.0
-offset_bottom = 391.0
-theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
-theme_override_fonts/font = ExtResource("6_ykci1")
-theme_override_font_sizes/font_size = 75
-text = "Już się zmierzcha"
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469190466]
-visible = false
-position = Vector2(634, 312)
-scale = Vector2(0.6, 0.6)
-texture = ExtResource("11_ykci1")
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1009340305]
 offset = Vector2(640, 360)
+
+[node name="player" parent="." unique_id=839408624 instance=ExtResource("12_8ltf8")]
+position = Vector2(181.00003, 1164)
+scale = Vector2(6.68, 6.68)
+menu_mode = true
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

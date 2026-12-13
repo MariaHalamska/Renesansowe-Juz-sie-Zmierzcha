@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://oe5nj074acyr"]
 
-[ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
-[ext_resource type="Script" uid="uid://4ejhtm4pg5ol" path="res://main.gd" id="1_kek77"]
-[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://scenes/player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://4ejhtm4pg5ol" path="res://scripts/main.gd" id="1_kek77"]
+[ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://scenes/piecioliniaParalax.tscn" id="3_ycdy4"]
 [ext_resource type="Texture2D" uid="uid://eduieot48rjw" path="res://assets/bgtlo.png" id="4_2cqfq"]
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="5_4c57u"]
 [ext_resource type="AudioStream" uid="uid://m5nbce58adve" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
@@ -14,8 +14,8 @@
 [ext_resource type="Texture2D" uid="uid://bthjobww6060l" path="res://assets/tlo3.png" id="20_qsp4k"]
 [ext_resource type="Texture2D" uid="uid://hpdid6l5na4p" path="res://assets/tlo2.png" id="21_kq58d"]
 [ext_resource type="Texture2D" uid="uid://h8i3si1uqbmr" path="res://assets/tlo1.png" id="22_seu75"]
-[ext_resource type="PackedScene" uid="uid://bicvy5iq25x1c" path="res://nuty.tscn" id="23_ok6jj"]
-[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://ruchome_liscie.tscn" id="146_ibca3"]
+[ext_resource type="PackedScene" uid="uid://bicvy5iq25x1c" path="res://scenes/nuty.tscn" id="23_ok6jj"]
+[ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://scenes/ruchome_liscie.tscn" id="146_ibca3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
 size = Vector2(32, 8)

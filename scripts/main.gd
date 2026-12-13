@@ -2,6 +2,7 @@ extends Node2D
 @onready var timer = $Timer
 @onready var player = $player
 
+
 func _ready():
 	timer.timeout.connect(_on_game_timer_timeout)
 

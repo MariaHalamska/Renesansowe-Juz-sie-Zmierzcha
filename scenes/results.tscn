@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dveho61jnxxyf" path="res://scenes/ruchome_liscie.tscn" id="7_n2gsa"]
 [ext_resource type="Texture2D" uid="uid://bycfi6f8jfcsa" path="res://assets/liscie2.png" id="8_6uev3"]
 [ext_resource type="FontFile" uid="uid://x3noe5nvqgd1" path="res://assets/Grenze_Gotisch/static/GrenzeGotisch-Medium.ttf" id="8_qhdta"]
-[ext_resource type="Texture2D" uid="uid://csw2xwch2fxsb" path="res://assets/juzsiezmierchatytul.png" id="8_vys4n"]
+[ext_resource type="Texture2D" path="res://assets/juzsiezmierchatytul.png" id="8_vys4n"]
 [ext_resource type="Texture2D" uid="uid://1m6ws3vsqfch" path="res://assets/liscie3.png" id="9_00qb5"]
 
 [node name="results" type="Node2D" unique_id=827535749]
@@ -82,11 +82,11 @@ visible = false
 position = Vector2(640, 337)
 
 [node name="Grafikaliscie" type="Sprite2D" parent="." unique_id=1204373602]
-visible = false
 position = Vector2(640, 337)
 texture = ExtResource("8_6uev3")
 
 [node name="Grafikaliscie2" type="Sprite2D" parent="." unique_id=1840826392]
+visible = false
 position = Vector2(640, 337)
 texture = ExtResource("9_00qb5")
 
