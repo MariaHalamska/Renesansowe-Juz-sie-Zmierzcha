@@ -15,8 +15,10 @@ config/description="Gra o Wacławie z Szamotuł"
 run/main_scene="uid://buquduy7luphu"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0.9529412, 0.91764706, 0.8392157, 1)
+boot_splash/stretch_mode=0
+boot_splash/use_filter=false
 boot_splash/image="uid://dxh12vjf6okjq"
-config/icon="res://icon.svg"
+config/icon="uid://cbi2bwaef8l01"
 
 [autoload]
 
