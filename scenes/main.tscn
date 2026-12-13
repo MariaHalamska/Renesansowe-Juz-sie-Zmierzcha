@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://oe5nj074acyr"]
 
-[ext_resource type="Texture2D" uid="uid://w0up1e1j6rmy" path="res://assets/grafikaliscie2.png" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://dyhskxmr2pry4" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://4ejhtm4pg5ol" path="res://main.gd" id="1_kek77"]
 [ext_resource type="PackedScene" uid="uid://bkfvqxsuikkg3" path="res://piecioliniaParalax.tscn" id="3_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://eduieot48rjw" path="res://assets/bgtlo.png" id="4_2cqfq"]
 [ext_resource type="Texture2D" uid="uid://dmlc1ik1kw1ny" path="res://assets/liscieMaska1.png" id="5_4c57u"]
 [ext_resource type="AudioStream" uid="uid://m5nbce58adve" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
 [ext_resource type="Texture2D" uid="uid://dl6hfjjoxsbuc" path="res://assets/ScoreUI.png" id="8_dg77c"]
@@ -49,7 +49,7 @@ metadata/_edit_use_anchors_ = true
 [node name="Tło" type="Sprite2D" parent="." unique_id=221807768]
 position = Vector2(642, 363.00003)
 scale = Vector2(1.109375, 1.1617901)
-texture = ExtResource("1_1bvp3")
+texture = ExtResource("4_2cqfq")
 
 [node name="Pieciolinia" parent="." unique_id=1813239099 instance=ExtResource("3_ycdy4")]
 scroll_offset = Vector2(0, 18)
@@ -160,15 +160,6 @@ position = Vector2(0, 20)
 texture = ExtResource("5_4c57u")
 offset = Vector2(640, 360)
 
-[node name="Parallax2D2" type="Parallax2D" parent="Clippinglisciestatic" unique_id=849475042]
-repeat_size = Vector2(2559, 0)
-autoscroll = Vector2(-55, 0)
-repeat_times = 2
-
-[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D2" unique_id=2109914034]
-position = Vector2(1280, 340)
-texture = ExtResource("19_xuqvo")
-
 [node name="Parallax2D3" type="Parallax2D" parent="Clippinglisciestatic" unique_id=489166161]
 repeat_size = Vector2(2559, 0)
 autoscroll = Vector2(-110, 0)
@@ -177,6 +168,16 @@ repeat_times = 2
 [node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D3" unique_id=1963136833]
 position = Vector2(1280, 340)
 texture = ExtResource("20_qsp4k")
+
+[node name="Parallax2D2" type="Parallax2D" parent="Clippinglisciestatic" unique_id=849475042]
+scroll_offset = Vector2(0, -32)
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-10, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D2" unique_id=2109914034]
+position = Vector2(1280, 340)
+texture = ExtResource("19_xuqvo")
 
 [node name="Parallax2D4" type="Parallax2D" parent="Clippinglisciestatic" unique_id=968608067]
 repeat_size = Vector2(2559, 0)

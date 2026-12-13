@@ -1,3 +1,32 @@
-# Godot 4+ specific ignores
+# Godot 4: imported resources and editor cache
 .godot/
-/android/
+
+# Godot 3 cache
+.import/
+
+# Build outputs
+bin/
+obj/
+
+# Exported builds
+/builds/
+/export/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example

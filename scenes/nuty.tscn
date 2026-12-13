@@ -23,22 +23,22 @@
 [node name="Nuty" type="Node2D" unique_id=361100961]
 
 [node name="polnuta1" parent="." unique_id=322789777 instance=ExtResource("1_l8pfv")]
-position = Vector2(1603, 27)
+position = Vector2(1603, -170)
 
 [node name="cwiercnuta2" parent="." unique_id=155013342 instance=ExtResource("1_jsmo4")]
-position = Vector2(1979, 16)
+position = Vector2(1979, -181)
 
 [node name="Osemka1" parent="." unique_id=882096998 instance=ExtResource("2_j0evn")]
-position = Vector2(2187, 5)
+position = Vector2(2187, -192)
 
 [node name="calanuta2" parent="." unique_id=1519968992 instance=ExtResource("3_773fp")]
-position = Vector2(2326, 5)
+position = Vector2(2326, -192)
 
 [node name="cwiercnuta" parent="." unique_id=2105919273 instance=ExtResource("4_l0w8h")]
-position = Vector2(2089, 5)
+position = Vector2(2089, -192)
 
 [node name="cala_nuta" parent="." unique_id=2093218513 instance=ExtResource("5_aj7os")]
-position = Vector2(1770, 5)
+position = Vector2(1770, -192)
 dzwiek = ExtResource("6_ea0h8")
 
 [node name="konczacanuta" parent="." unique_id=1921273579 instance=ExtResource("8_nn7wa")]
@@ -46,10 +46,10 @@ position = Vector2(3753, 370)
 dzwiek = ExtResource("13_nn7wa")
 
 [node name="nutazkropka1" parent="." unique_id=1669692534 instance=ExtResource("9_l8pfv")]
-position = Vector2(2489, 5)
+position = Vector2(2489, -192)
 
 [node name="nutazkropka2" parent="." unique_id=1180937570 instance=ExtResource("10_tu3qn")]
-position = Vector2(2653, -1)
+position = Vector2(2653, -198)
 
 [node name="Parallax2D" parent="." unique_id=1813239099 instance=ExtResource("12_o4ws0")]
 repeat_times = 5

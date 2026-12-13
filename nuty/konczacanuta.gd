@@ -25,7 +25,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		tween.tween_method(func(v): $AudioStreamPlayer2D.volume_db=linear_to_db(v),1.0,0.001,dlugosc)
 		await tween.finished
 		
-		get_tree().change_scene_to_file("res://results.tscn")
+		get_tree().change_scene_to_file("res://scenes/results.tscn")
 		queue_free()
 
 func _on_animated_sprite_2d_animation_finished() -> void:

@@ -10,7 +10,7 @@ func _ready():
 
 func _on_screen_exited():
 		GameMenager.final_score = notes_collected
-		get_tree().change_scene_to_file("res://results.tscn")
+		get_tree().change_scene_to_file("res://scenes/results.tscn")
 
 @onready var notes_label : Label = $"../CanvasLayer/NotesLabel"
 

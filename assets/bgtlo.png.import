@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2xy3h03v48q4"
-path="res://.godot/imported/obraz.png-6f30cf536560d1635e9a95618487b04f.ctex"
+uid="uid://eduieot48rjw"
+path="res://.godot/imported/bgtlo.png-39e8c1d5fcec8ae4aa48c1638cda636b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://obraz.png"
-dest_files=["res://.godot/imported/obraz.png-6f30cf536560d1635e9a95618487b04f.ctex"]
+source_file="res://assets/bgtlo.png"
+dest_files=["res://.godot/imported/bgtlo.png-39e8c1d5fcec8ae4aa48c1638cda636b.ctex"]
 
 [params]
 
