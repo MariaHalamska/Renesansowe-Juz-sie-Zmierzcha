@@ -22,7 +22,7 @@ oraz tworzenia gier komputerowych.
 
 1. Sklonuj repozytorium:
    ```bash
-   git clone https://github.com/MariaHalamska/Juz-sie-zmierzcha.git 
+   git clone https://github.com/MariaHalamska/Renesansowe-Juz-sie-Zmierzcha.git 
    ```
 2. Otwórz Godot Engine.
 3. Wybierz opcję Import.
