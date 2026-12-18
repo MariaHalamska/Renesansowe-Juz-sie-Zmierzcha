@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://m5nbce58adve" path="res://assets/modlitwa-gdy-dziatki-ida-spac-juz-sie-zmierzcha-waclaw-z-szamotol-ok-1533-r-ok-1568.mp3" id="8_5vw27"]
 [ext_resource type="Texture2D" uid="uid://dl6hfjjoxsbuc" path="res://assets/ScoreUI.png" id="8_dg77c"]
 [ext_resource type="Texture2D" uid="uid://dtdqdwe08keqf" path="res://assets/liscie.png" id="8_efxa6"]
+[ext_resource type="Texture2D" uid="uid://dmcamlkmd6qpc" path="res://assets/tlo5.png" id="10_muem4"]
 [ext_resource type="FontFile" uid="uid://csjwcfuwi4556" path="res://assets/Pirata_One/PirataOne-Regular.ttf" id="12_2cqfq"]
 [ext_resource type="Texture2D" uid="uid://cywllhh7q8oia" path="res://assets/klucz.png" id="12_w48qg"]
 [ext_resource type="Texture2D" uid="uid://53gh8840dbkk" path="res://assets/tlo4.png" id="19_xuqvo"]
@@ -160,14 +161,14 @@ position = Vector2(0, 20)
 texture = ExtResource("5_4c57u")
 offset = Vector2(640, 360)
 
-[node name="Parallax2D3" type="Parallax2D" parent="Clippinglisciestatic" unique_id=489166161]
+[node name="Parallax2D6" type="Parallax2D" parent="Clippinglisciestatic" unique_id=74387650]
 repeat_size = Vector2(2559, 0)
 autoscroll = Vector2(-110, 0)
 repeat_times = 2
 
-[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D3" unique_id=1963136833]
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D6" unique_id=1898649011]
 position = Vector2(1280, 340)
-texture = ExtResource("20_qsp4k")
+texture = ExtResource("10_muem4")
 
 [node name="Parallax2D2" type="Parallax2D" parent="Clippinglisciestatic" unique_id=849475042]
 scroll_offset = Vector2(0, -32)
@@ -178,6 +179,15 @@ repeat_times = 2
 [node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D2" unique_id=2109914034]
 position = Vector2(1280, 340)
 texture = ExtResource("19_xuqvo")
+
+[node name="Parallax2D3" type="Parallax2D" parent="Clippinglisciestatic" unique_id=489166161]
+repeat_size = Vector2(2559, 0)
+autoscroll = Vector2(-110, 0)
+repeat_times = 2
+
+[node name="ParalaxBg" type="Sprite2D" parent="Clippinglisciestatic/Parallax2D3" unique_id=1963136833]
+position = Vector2(1280, 340)
+texture = ExtResource("20_qsp4k")
 
 [node name="Parallax2D4" type="Parallax2D" parent="Clippinglisciestatic" unique_id=968608067]
 repeat_size = Vector2(2559, 0)
