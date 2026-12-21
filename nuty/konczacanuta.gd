@@ -1,6 +1,7 @@
 extends Node2D
 
 @export var dzwiek: AudioStream
+@export_range(-40.0, 6.0, 0.5) var volume_db: float = 0.0
 var dlugosc:=2.0
 
 @onready var anim = get_node ("AnimatedSprite2D")
@@ -14,6 +15,7 @@ func _process(delta):
 func _ready():
 	anim.stop()
 	$AudioStreamPlayer2D.stream = dzwiek
+	$AudioStreamPlayer2D.volume_db = volume_db
 	
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.name == "player":

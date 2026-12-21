@@ -260,102 +260,127 @@ dzwiek = ExtResource("15_tu3qn")
 [node name="cala_nuta7" parent="." unique_id=2041654731 instance=ExtResource("5_aj7os")]
 position = Vector2(16000, 321)
 dzwiek = ExtResource("15_tu3qn")
+volume_db = -11.0
 
 [node name="calanuta19" parent="." unique_id=763047944 instance=ExtResource("3_773fp")]
 position = Vector2(16800, 321)
 dzwiek = ExtResource("15_tu3qn")
+volume_db = -11.0
 
 [node name="polnuta16" parent="." unique_id=2024770946 instance=ExtResource("1_l8pfv")]
 position = Vector2(17200, 366)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="polnuta17" parent="." unique_id=1796620602 instance=ExtResource("17_o4ws0")]
 position = Vector2(17400, 301)
 dzwiek = ExtResource("16_hm1t1")
+volume_db = -11.0
 
 [node name="polnuta18" parent="." unique_id=1335437749 instance=ExtResource("1_l8pfv")]
 position = Vector2(17600, 343)
 dzwiek = ExtResource("14_l8pfv")
+volume_db = -11.0
 
 [node name="nutazkropka6" parent="." unique_id=917752034 instance=ExtResource("9_l8pfv")]
 position = Vector2(17800, 318)
 dzwiek = ExtResource("15_tu3qn")
+volume_db = -11.0
 
 [node name="cwiercnuta19" parent="." unique_id=1882176060 instance=ExtResource("4_l0w8h")]
 position = Vector2(18100, 342)
 dzwiek = ExtResource("14_l8pfv")
+volume_db = -11.0
 
 [node name="cwiercnuta20" parent="." unique_id=1331708342 instance=ExtResource("4_l0w8h")]
 position = Vector2(18200, 359)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="cwiercnuta21" parent="." unique_id=619546942 instance=ExtResource("4_l0w8h")]
 position = Vector2(18300, 383)
 dzwiek = ExtResource("18_jgkjf")
+volume_db = -11.0
 
 [node name="calanuta20" parent="." unique_id=1415673703 instance=ExtResource("3_773fp")]
 position = Vector2(18400, 364)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="calanuta21" parent="." unique_id=1577302501 instance=ExtResource("3_773fp")]
 position = Vector2(18800, 339)
 dzwiek = ExtResource("14_l8pfv")
+volume_db = -11.0
 
 [node name="cala_nuta8" parent="." unique_id=1530331218 instance=ExtResource("5_aj7os")]
 position = Vector2(19200, 362)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="calanuta22" parent="." unique_id=1484400880 instance=ExtResource("3_773fp")]
 position = Vector2(20000, 296)
 dzwiek = ExtResource("16_hm1t1")
+volume_db = -11.0
 
 [node name="polnuta19" parent="." unique_id=100497964 instance=ExtResource("17_o4ws0")]
 position = Vector2(20400, 296)
 dzwiek = ExtResource("16_hm1t1")
+volume_db = -11.0
 
 [node name="calanuta23" parent="." unique_id=994058714 instance=ExtResource("3_773fp")]
 position = Vector2(20600, 363)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="polnuta20" parent="." unique_id=1300317485 instance=ExtResource("1_l8pfv")]
 position = Vector2(21000, 346)
 dzwiek = ExtResource("14_l8pfv")
+volume_db = -11.0
 
 [node name="polnuta21" parent="." unique_id=259191557 instance=ExtResource("1_l8pfv")]
 position = Vector2(21200, 323)
 dzwiek = ExtResource("15_tu3qn")
+volume_db = -11.0
 
 [node name="nutazkropka2" parent="." unique_id=1180937570 instance=ExtResource("10_tu3qn")]
 position = Vector2(21400, 277)
 dzwiek = ExtResource("6_ea0h8")
+volume_db = -11.0
 
 [node name="cwiercnuta22" parent="." unique_id=28368653 instance=ExtResource("1_jsmo4")]
 position = Vector2(21700, 300)
 dzwiek = ExtResource("16_hm1t1")
+volume_db = -11.0
 
 [node name="cwiercnuta23" parent="." unique_id=1494802559 instance=ExtResource("4_l0w8h")]
 position = Vector2(21820, 314)
 dzwiek = ExtResource("15_tu3qn")
+volume_db = -11.0
 
 [node name="cwiercnuta24" parent="." unique_id=1214304357 instance=ExtResource("4_l0w8h")]
 position = Vector2(21940, 337)
 dzwiek = ExtResource("14_l8pfv")
+volume_db = -11.0
 
 [node name="calanuta24" parent="." unique_id=1346553389 instance=ExtResource("3_773fp")]
 position = Vector2(22060, 366)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="calanuta25" parent="." unique_id=1933810898 instance=ExtResource("3_773fp")]
 position = Vector2(22540, 348)
 dzwiek = ExtResource("23_jog0h")
+volume_db = -11.0
 
 [node name="calanuta26" parent="." unique_id=959241482 instance=ExtResource("3_773fp")]
 position = Vector2(23020, 364)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="konczacanuta" parent="." unique_id=1921273579 instance=ExtResource("8_nn7wa")]
 position = Vector2(23500, 370)
 dzwiek = ExtResource("13_nn7wa")
+volume_db = -11.0
 
 [node name="Przeszkody" type="Node2D" parent="." unique_id=63235730]
 

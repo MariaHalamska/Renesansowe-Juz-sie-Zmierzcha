@@ -1,6 +1,7 @@
 extends Node2D
 
 @export var dzwiek: AudioStream
+@export_range(-40.0, 6.0, 0.5) var volume_db: float = 0.0
 var dlugosc:=0.45
 
 @onready var anim = get_node ("AnimatedSprite2D")
@@ -14,15 +15,19 @@ func _process(delta):
 func _ready():
 	anim.stop()
 	$AudioStreamPlayer2D.stream = dzwiek
+	$AudioStreamPlayer2D.volume_db = volume_db
 	
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.name == "player":
 		anim.play("collected")
 		body.add_point()
 		$AudioStreamPlayer2D.play()
-		
+
+		var start_lin = db_to_linear(volume_db)
 		var tween = create_tween()
-		tween.tween_method(func(v): $AudioStreamPlayer2D.volume_db=linear_to_db(v),1.0,0.001,dlugosc)
+		tween.tween_method(
+			func(v): $AudioStreamPlayer2D.volume_db = linear_to_db(v),
+			start_lin, 0.001, dlugosc)
 		await tween.finished
 		queue_free()
 
