@@ -7,8 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://8nyr423e778r" path="res://assets/waculaspad2/FINAL10FPS SPAD_00005.png" id="5_dt7fs"]
 [ext_resource type="Texture2D" uid="uid://d0xb3tgbj8qwb" path="res://assets/waculaspad2/FINAL10FPS SPAD_00006.png" id="6_wqfne"]
 [ext_resource type="Texture2D" uid="uid://b53s6belq5l13" path="res://assets/waculaspad2/FINAL10FPS SPAD_00007.png" id="7_wnwbv"]
-[ext_resource type="Texture2D" uid="uid://dffv77mxuek1u" path="res://assets/waculaskok2/FINAL10FPS SKOK_00002.png" id="9_gl8cc"]
-[ext_resource type="Texture2D" uid="uid://cingayw6rpywc" path="res://assets/waculaskok2/FINAL10FPS SKOK_00003.png" id="10_487ah"]
 [ext_resource type="Texture2D" uid="uid://c5owphw8f2f08" path="res://assets/waculaskok2/FINAL10FPS SKOK_00004.png" id="11_md1ol"]
 [ext_resource type="Texture2D" uid="uid://ewhixndd4o4y" path="res://assets/waculaskok2/FINAL10FPS SKOK_00005.png" id="12_bj30b"]
 [ext_resource type="Texture2D" uid="uid://cghqwb8con4ju" path="res://assets/waculaskok2/FINAL10FPS SKOK_00006.png" id="13_jc3p3"]
@@ -48,7 +46,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_wnwbv")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"down",
 "speed": 10.0
 }, {
@@ -62,12 +60,6 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("9_gl8cc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_487ah")
-}, {
-"duration": 1.0,
 "texture": ExtResource("11_md1ol")
 }, {
 "duration": 1.0,
@@ -79,7 +71,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("14_hax0n")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"jump",
 "speed": 10.0
 }, {
@@ -150,7 +142,7 @@ root_node = NodePath("../..")
 position = Vector2(6.556511e-07, 2.0000002)
 scale = Vector2(0.013888889, 0.013888889)
 sprite_frames = SubResource("SpriteFrames_no5bk")
-animation = &"run"
+animation = &"jump"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1033025031]
 position = Vector2(-1, 5.75)

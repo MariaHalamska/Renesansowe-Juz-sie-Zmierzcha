@@ -64,6 +64,7 @@ position = Vector2(759, 226)
 
 [node name="platform1" type="StaticBody2D" parent="pieciolinia" unique_id=547060408]
 position = Vector2(-256, -11.999992)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform1" unique_id=956581115]
 position = Vector2(0, 67)
@@ -72,6 +73,7 @@ one_way_collision = true
 
 [node name="platform2" type="StaticBody2D" parent="pieciolinia" unique_id=227603809]
 position = Vector2(-256, 66.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform2" unique_id=1414235378]
 position = Vector2(0, 15.5)
@@ -80,6 +82,7 @@ one_way_collision = true
 
 [node name="platform3" type="StaticBody2D" parent="pieciolinia" unique_id=2006863945]
 position = Vector2(-256, 96.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform3" unique_id=129139353]
 position = Vector2(0, 14.5)
@@ -88,6 +91,7 @@ one_way_collision = true
 
 [node name="platform4" type="StaticBody2D" parent="pieciolinia" unique_id=192689664]
 position = Vector2(-256, 127.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform4" unique_id=331180891]
 position = Vector2(0, 5.5)
@@ -96,6 +100,7 @@ one_way_collision = true
 
 [node name="platform5" type="StaticBody2D" parent="pieciolinia" unique_id=1601720984]
 position = Vector2(-256, 153.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform5" unique_id=585622296]
 position = Vector2(0, 1.5)
@@ -104,6 +109,7 @@ one_way_collision = true
 
 [node name="platform6" type="StaticBody2D" parent="pieciolinia" unique_id=1631410209]
 position = Vector2(-256, 180.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform6" unique_id=1906475530]
 position = Vector2(0, -5.5)
@@ -112,6 +118,7 @@ one_way_collision = true
 
 [node name="platform7" type="StaticBody2D" parent="pieciolinia" unique_id=1920126066]
 position = Vector2(-256, 206.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform7" unique_id=271620919]
 position = Vector2(0, -6.5)
@@ -120,6 +127,7 @@ one_way_collision = true
 
 [node name="platform8" type="StaticBody2D" parent="pieciolinia" unique_id=1903303897]
 position = Vector2(-256, 235.5)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform8" unique_id=1957944409]
 position = Vector2(0, -11.5)
@@ -128,6 +136,7 @@ one_way_collision = true
 
 [node name="platform9" type="StaticBody2D" parent="pieciolinia" unique_id=1882324000]
 position = Vector2(-256, 263)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform9" unique_id=83585868]
 position = Vector2(0, -11.5)
@@ -136,6 +145,7 @@ one_way_collision = true
 
 [node name="platform10" type="StaticBody2D" parent="pieciolinia" unique_id=403359911]
 position = Vector2(-256, 273)
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform10" unique_id=2108123626]
 shape = SubResource("RectangleShape2D_no5bk")
@@ -143,6 +153,7 @@ shape = SubResource("RectangleShape2D_no5bk")
 [node name="player" parent="." unique_id=977608398 instance=ExtResource("1_ig7tw")]
 position = Vector2(501, 379)
 scale = Vector2(2.08, 2.08)
+collision_mask = 3
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=384677379]
 position = Vector2(0, 29.75)

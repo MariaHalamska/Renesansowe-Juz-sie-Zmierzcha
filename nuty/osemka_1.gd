@@ -2,6 +2,7 @@ extends Node2D
 
 @export var dzwiek: AudioStream
 var dlugosc:=0.23
+var collected := false
 
 @onready var anim = get_node ("AnimatedSprite2D")
 @onready var notifier: VisibleOnScreenNotifier2D=$AnimatedSprite2D/VisibleOnScreenNotifier2D
@@ -16,6 +17,11 @@ func _ready():
 	$AudioStreamPlayer2D.stream = dzwiek
 	
 func _on_area_2d_body_entered(body: Node2D) -> void:
+	if collected or body.name != "player":
+		return
+		collected = true
+		$Area2D/CollisionShape2D.set_deferred("disabled", true)
+			
 	if body.name == "player":
 		anim.play("collected")
 		body.add_point()
