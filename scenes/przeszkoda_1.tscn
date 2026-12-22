@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b6uwqw3njy2b1"]
 
-[ext_resource type="Script" uid="uid://dmtm25nk0uf1" path="res://przeszkoda_1.gd" id="1_28bnr"]
+[ext_resource type="Script" uid="uid://dmtm25nk0uf1" path="res://scripts/przeszkoda_1.gd" id="1_28bnr"]
 [ext_resource type="Texture2D" uid="uid://d23mx0muk0wvq" path="res://assets/przeszkoda1/1.png" id="2_ibx1f"]
 [ext_resource type="Texture2D" uid="uid://c7tunfahyg7p2" path="res://assets/przeszkoda1/2.png" id="3_63rbb"]
 [ext_resource type="Texture2D" uid="uid://024akauepwg2" path="res://assets/przeszkoda1/3.png" id="4_mwc6k"]
@@ -35,13 +35,14 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_no5bk"]
+size = Vector2(113, 101)
 
 [node name="przeszkoda1" type="Node2D" unique_id=1068067654]
 script = ExtResource("1_28bnr")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=822156287]
-position = Vector2(0, -1)
-scale = Vector2(0.14218749, 0.14218749)
+position = Vector2(57.88594, 58.568672)
+scale = Vector2(0.8152798, 0.8152798)
 sprite_frames = SubResource("SpriteFrames_no5bk")
 frame = 1
 frame_progress = 0.7844234
@@ -49,11 +50,12 @@ frame_progress = 0.7844234
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="AnimatedSprite2D" unique_id=1686208108]
 position = Vector2(-9.999999, -48.749996)
 scale = Vector2(1.2499999, 1.2499999)
-rect = Rect2(-48.26375, -10, 112.5275, 110.89012)
+rect = Rect2(-48.26375, -10, 112.5275, 99.467415)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=325741493]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1506723663]
+position = Vector2(58.5, 58.5)
 shape = SubResource("RectangleShape2D_no5bk")
 
 [connection signal="screen_entered" from="AnimatedSprite2D/VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_entered"]

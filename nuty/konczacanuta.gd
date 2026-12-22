@@ -2,7 +2,7 @@ extends Node2D
 
 @export var dzwiek: AudioStream
 @export_range(-40.0, 6.0, 0.5) var volume_db: float = 0.0
-var dlugosc:=2.0
+var dlugosc:=4.0
 var collected := false
 
 @onready var anim = get_node ("AnimatedSprite2D")

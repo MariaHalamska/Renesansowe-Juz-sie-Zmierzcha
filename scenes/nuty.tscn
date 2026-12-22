@@ -26,6 +26,9 @@
 [ext_resource type="AudioStream" uid="uid://cstwcyr2xy8bv" path="res://assets/AudioCollect/A#4.mp3" id="22_d4sd2"]
 [ext_resource type="AudioStream" uid="uid://2k04yhw1gvrh" path="res://assets/AudioCollect/C5.mp3" id="23_7ujav"]
 [ext_resource type="AudioStream" uid="uid://b8ltt4qor3kns" path="res://assets/AudioCollect/C#4.mp3" id="23_jog0h"]
+[ext_resource type="PackedScene" uid="uid://cr5dr18o7pcf2" path="res://scenes/przeszkoda_2.tscn" id="27_mte0v"]
+[ext_resource type="PackedScene" uid="uid://c2puq0mf0aikq" path="res://scenes/przeszkoda_3.tscn" id="28_don7m"]
+[ext_resource type="PackedScene" uid="uid://ddbdpmw47c8gc" path="res://scenes/przeszkoda_4.tscn" id="29_wymc7"]
 
 [node name="Nuty" type="Node2D" unique_id=361100961]
 
@@ -384,18 +387,44 @@ volume_db = -11.0
 
 [node name="Przeszkody" type="Node2D" parent="." unique_id=63235730]
 
+[node name="przeszkoda_2" parent="Przeszkody" unique_id=1211306249 instance=ExtResource("27_mte0v")]
+position = Vector2(1178, 388)
+
 [node name="przeszkoda1" parent="Przeszkody" unique_id=1068067654 instance=ExtResource("11_hm1t1")]
-position = Vector2(1203, 308)
-scale = Vector2(4.8, 4.8)
+position = Vector2(2154, 326)
 
-[node name="przeszkoda2" parent="Przeszkody" unique_id=1848285390 instance=ExtResource("11_hm1t1")]
-position = Vector2(1979, 435)
-scale = Vector2(4.8, 4.8)
+[node name="przeszkoda_3" parent="Przeszkody" unique_id=1791984696 instance=ExtResource("28_don7m")]
+position = Vector2(2763, 342)
 
-[node name="przeszkoda3" parent="Przeszkody" unique_id=1432189626 instance=ExtResource("11_hm1t1")]
-position = Vector2(2666, 331)
-scale = Vector2(4.9, 4.9)
+[node name="przeszkoda_4" parent="Przeszkody" unique_id=578628740 instance=ExtResource("29_wymc7")]
+position = Vector2(3412, 395)
 
-[node name="przeszkoda4" parent="Przeszkody" unique_id=218782744 instance=ExtResource("11_hm1t1")]
-position = Vector2(3057, 256)
-scale = Vector2(4.8, 4.8)
+[node name="przeszkoda_5" parent="Przeszkody" unique_id=780554292 instance=ExtResource("27_mte0v")]
+position = Vector2(5506, 325)
+
+[node name="przeszkoda2" parent="Przeszkody" unique_id=1462605722 instance=ExtResource("11_hm1t1")]
+position = Vector2(4327, 308)
+
+[node name="przeszkoda_7" parent="Przeszkody" unique_id=1875872048 instance=ExtResource("29_wymc7")]
+position = Vector2(10205, 396)
+
+[node name="przeszkoda_8" parent="Przeszkody" unique_id=934969792 instance=ExtResource("28_don7m")]
+position = Vector2(8800, 341)
+
+[node name="przeszkoda3" parent="Przeszkody" unique_id=36731381 instance=ExtResource("11_hm1t1")]
+position = Vector2(15446, 331)
+
+[node name="przeszkoda_9" parent="Przeszkody" unique_id=1953883696 instance=ExtResource("28_don7m")]
+position = Vector2(18590, 274)
+
+[node name="przeszkoda_10" parent="Przeszkody" unique_id=2121656063 instance=ExtResource("29_wymc7")]
+position = Vector2(19727, 394)
+
+[node name="przeszkoda_11" parent="Przeszkody" unique_id=990354589 instance=ExtResource("28_don7m")]
+position = Vector2(11496, 298)
+
+[node name="przeszkoda_12" parent="Przeszkody" unique_id=1064697203 instance=ExtResource("27_mte0v")]
+position = Vector2(6995, 321)
+
+[node name="przeszkoda_13" parent="Przeszkody" unique_id=206828033 instance=ExtResource("27_mte0v")]
+position = Vector2(16406, 368)

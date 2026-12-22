@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cr5dr18o7pcf2"]
+
+[ext_resource type="Script" uid="uid://boh5qw0swjay0" path="res://scripts/przeszkoda_2.gd" id="1_jlmpa"]
+[ext_resource type="Texture2D" uid="uid://0vi5gw5phijx" path="res://assets/przeszkoda2/przeszkoda21.png" id="2_01dls"]
+[ext_resource type="Texture2D" uid="uid://bd2cptovwjkje" path="res://assets/przeszkoda2/przeszkoda22.png" id="3_xdfvd"]
+[ext_resource type="Texture2D" uid="uid://clb04jd0p7n80" path="res://assets/przeszkoda2/przeszkoda23.png" id="4_yrnsi"]
+[ext_resource type="Texture2D" uid="uid://cs6dholbjex76" path="res://assets/przeszkoda2/przeszkoda24.png" id="5_5i5kr"]
+[ext_resource type="Texture2D" uid="uid://debfwkk6wcdea" path="res://assets/przeszkoda2/przeszkoda25.png" id="6_m40m2"]
+[ext_resource type="Texture2D" uid="uid://c0ftea1e7ofvk" path="res://assets/przeszkoda2/przeszkoda26.png" id="7_28j0o"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vusek"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_01dls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xdfvd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_yrnsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_5i5kr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_m40m2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_28j0o")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 9.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bxc8o"]
+size = Vector2(28.921581, 61.274536)
+
+[node name="przeszkoda_2" type="Node2D" unique_id=1211306249]
+script = ExtResource("1_jlmpa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=868599859]
+position = Vector2(1.999999, 11.754723)
+scale = Vector2(0.8490565, 0.8490565)
+sprite_frames = SubResource("SpriteFrames_vusek")
+frame_progress = 0.29723895
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="AnimatedSprite2D" unique_id=786167667]
+position = Vector2(0, -51.712986)
+scale = Vector2(0.5604918, 1.2499999)
+rect = Rect2(-48.26375, -16.957615, 122.02041, 117.84773)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2057400099]
+scale = Vector2(2.0400004, 2.0400004)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1157088500]
+position = Vector2(3.676468, 5.6372466)
+scale = Vector2(0.9999991, 0.9999991)
+shape = SubResource("RectangleShape2D_bxc8o")
+
+[connection signal="screen_entered" from="AnimatedSprite2D/VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_entered"]
