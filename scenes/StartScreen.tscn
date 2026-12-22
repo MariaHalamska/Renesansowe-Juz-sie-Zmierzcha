@@ -313,6 +313,7 @@ text = "Graj"
 flat = true
 
 [node name="QuitButton" type="Button" parent="." unique_id=1614211750]
+visible = false
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -332,31 +333,49 @@ flat = true
 position = Vector2(640, 356)
 
 [node name="Label2" type="Label" parent="." unique_id=1253479021]
-offset_left = 381.0
-offset_top = 871.0
-offset_right = 1234.0
-offset_bottom = 1072.0
+offset_left = 472.0
+offset_top = 910.0
+offset_right = 1325.0
+offset_bottom = 1111.0
 theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
 theme_override_fonts/font = ExtResource("6_ykci1")
-theme_override_font_sizes/font_size = 36
-text = "Już się zmierzcha to gra bazująca na stylistyce renesansowej.
-Głównym bohaterem jest najpopularniejszy muzyk przed Chopinem.
-Wacław z Szamotuł 
-Pieśń już się zmierzcha, której jest autorem cośtam coś
-Informacje 
-urodzony w Szamotułach data
-napisał tyle pieśni ale większość spalili 
-Maria Halamska 2026"
+theme_override_font_sizes/font_size = 28
+text = "Zbierz wszystkie nutki z pieśni „Już się zmierzcha” Wacława z Szamotuł, 
+ale uważaj, bo błędne nutki będą próbowały Cię zepchnąć! 
+Steruj strzałkami góra/dół, a na telefonie przesuwaj palcem."
 
 [node name="Label" type="Label" parent="." unique_id=1515656113]
-offset_left = 90.0
-offset_top = 792.0
-offset_right = 210.0
-offset_bottom = 863.0
+offset_left = 470.0
+offset_top = 839.0
+offset_right = 590.0
+offset_bottom = 910.0
 theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
 theme_override_fonts/font = ExtResource("6_ykci1")
-theme_override_font_sizes/font_size = 54
+theme_override_font_sizes/font_size = 48
 text = "O grze"
+
+[node name="Label3" type="Label" parent="." unique_id=1495065747]
+offset_left = 473.0
+offset_top = 1097.0
+offset_right = 756.0
+offset_bottom = 1168.0
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("6_ykci1")
+theme_override_font_sizes/font_size = 48
+text = "Kim był Wacław?"
+
+[node name="Label4" type="Label" parent="." unique_id=103947031]
+offset_left = 473.0
+offset_top = 1178.0
+offset_right = 1326.0
+offset_bottom = 1379.0
+theme_override_colors/font_color = Color(0.25490198, 0.38431373, 0.5137255, 1)
+theme_override_fonts/font = ExtResource("6_ykci1")
+theme_override_font_sizes/font_size = 28
+text = "Wacław z Szamotuł (ok. 1524 – ok. 1560) 
+to jeden z najważniejszych polskich kompozytorów renesansu. 
+Urodził się w Szamotułach, 
+a komponował m.in. dla króla Zygmunta Augusta."
 
 [node name="ArrowDown" type="TextureButton" parent="." unique_id=777887570]
 custom_minimum_size = Vector2(64, 64)
@@ -394,7 +413,7 @@ texture = ExtResource("10_ykci1")
 offset = Vector2(640, 360)
 
 [node name="player" parent="." unique_id=839408624 instance=ExtResource("12_8ltf8")]
-position = Vector2(181.00003, 1164)
+position = Vector2(217.00002, 1120.0001)
 scale = Vector2(6.68, 6.68)
 menu_mode = true
 

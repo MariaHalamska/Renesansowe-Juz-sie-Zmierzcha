@@ -38,6 +38,7 @@ text = "Zagraj ponownie"
 flat = true
 
 [node name="QuitButton" type="Button" parent="." unique_id=1504741726]
+visible = false
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0

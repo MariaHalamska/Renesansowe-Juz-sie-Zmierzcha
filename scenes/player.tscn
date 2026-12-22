@@ -52,11 +52,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("32_hhpqf")
+"texture": ExtResource("2_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dt7fs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wqfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wnwbv")
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 5.0
+"speed": 10.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -142,7 +157,8 @@ root_node = NodePath("../..")
 position = Vector2(6.556511e-07, 2.0000002)
 scale = Vector2(0.013888889, 0.013888889)
 sprite_frames = SubResource("SpriteFrames_no5bk")
-animation = &"jump"
+animation = &"idle"
+frame_progress = 0.42688775
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1033025031]
 position = Vector2(-1, 5.75)

@@ -17,7 +17,7 @@ var dropping := false
 
 func _ready():
 	if menu_mode:
-		anim.play("jump")
+		anim.play("idle")
 		return
 	anim.animation_finished.connect(func(): anim.play("run"))
 	anim.play("run")

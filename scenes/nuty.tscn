@@ -21,6 +21,7 @@
 [ext_resource type="AudioStream" uid="uid://d15g4fex6ovlm" path="res://assets/AudioCollect/A#3.mp3" id="18_jgkjf"]
 [ext_resource type="AudioStream" uid="uid://bppdb5yuneie2" path="res://assets/AudioCollect/G#3.mp3" id="19_ib7bi"]
 [ext_resource type="AudioStream" uid="uid://ccq3o7w24mx0j" path="res://assets/AudioCollect/G3.mp3" id="20_7ujav"]
+[ext_resource type="Texture2D" uid="uid://b3bojmi1bwl7f" path="res://assets/piecioliniaDO1NUTKI.png" id="20_don7m"]
 [ext_resource type="AudioStream" uid="uid://chk7hq3qlrgdq" path="res://assets/AudioCollect/E4.mp3" id="20_tu3qn"]
 [ext_resource type="AudioStream" uid="uid://d0cb7rug1y5wl" path="res://assets/AudioCollect/F3.mp3" id="21_jog0h"]
 [ext_resource type="AudioStream" uid="uid://cstwcyr2xy8bv" path="res://assets/AudioCollect/A#4.mp3" id="22_d4sd2"]
@@ -33,6 +34,7 @@
 [node name="Nuty" type="Node2D" unique_id=361100961]
 
 [node name="Parallax2D" parent="." unique_id=1813239099 instance=ExtResource("12_o4ws0")]
+visible = false
 scroll_offset = Vector2(520, 0)
 repeat_times = 20
 
@@ -133,8 +135,14 @@ position = Vector2(6600, 433)
 dzwiek = ExtResource("20_7ujav")
 
 [node name="calanuta8" parent="." unique_id=533565421 instance=ExtResource("3_773fp")]
-position = Vector2(6800, 454)
+position = Vector2(6800, 450)
 dzwiek = ExtResource("21_jog0h")
+
+[node name="Sprite2D" type="Sprite2D" parent="calanuta8" unique_id=815541686]
+show_behind_parent = true
+position = Vector2(4.4999585, 34)
+scale = Vector2(1.2234051, 1)
+texture = ExtResource("20_don7m")
 
 [node name="calanuta9" parent="." unique_id=84275436 instance=ExtResource("3_773fp")]
 position = Vector2(7200, 435)
