@@ -67,7 +67,7 @@ position = Vector2(-256, -11.999992)
 collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform1" unique_id=956581115]
-position = Vector2(0, 67)
+position = Vector2(0, 75)
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 
@@ -76,7 +76,7 @@ position = Vector2(-256, 66.5)
 collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pieciolinia/platform2" unique_id=1414235378]
-position = Vector2(0, 15.5)
+position = Vector2(0, 18.5)
 shape = SubResource("RectangleShape2D_no5bk")
 one_way_collision = true
 

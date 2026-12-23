@@ -1,50 +1,39 @@
 [gd_scene format=3 uid="uid://dyhskxmr2pry4"]
 
 [ext_resource type="Script" uid="uid://xuftdr0xmk3t" path="res://scripts/player.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://ctt4vp1a2hnej" path="res://assets/waculaspad2/FINAL10FPS SPAD_00002.png" id="2_ujl30"]
-[ext_resource type="Texture2D" uid="uid://d32806uck4gdj" path="res://assets/waculaspad2/FINAL10FPS SPAD_00003.png" id="3_31cv2"]
-[ext_resource type="Texture2D" uid="uid://cywfdeukgq3lf" path="res://assets/waculaspad2/FINAL10FPS SPAD_00004.png" id="4_pf23h"]
-[ext_resource type="Texture2D" uid="uid://8nyr423e778r" path="res://assets/waculaspad2/FINAL10FPS SPAD_00005.png" id="5_dt7fs"]
-[ext_resource type="Texture2D" uid="uid://d0xb3tgbj8qwb" path="res://assets/waculaspad2/FINAL10FPS SPAD_00006.png" id="6_wqfne"]
-[ext_resource type="Texture2D" uid="uid://b53s6belq5l13" path="res://assets/waculaspad2/FINAL10FPS SPAD_00007.png" id="7_wnwbv"]
-[ext_resource type="Texture2D" uid="uid://c5owphw8f2f08" path="res://assets/waculaskok2/FINAL10FPS SKOK_00004.png" id="11_md1ol"]
-[ext_resource type="Texture2D" uid="uid://ewhixndd4o4y" path="res://assets/waculaskok2/FINAL10FPS SKOK_00005.png" id="12_bj30b"]
-[ext_resource type="Texture2D" uid="uid://cghqwb8con4ju" path="res://assets/waculaskok2/FINAL10FPS SKOK_00006.png" id="13_jc3p3"]
-[ext_resource type="Texture2D" uid="uid://6gbf7uqbjetx" path="res://assets/waculaskok2/FINAL10FPS SKOK_00007.png" id="14_hax0n"]
-[ext_resource type="Texture2D" uid="uid://byqcga3u44oa0" path="res://assets/waculapng/FINAL10FPS_00002.png" id="32_hhpqf"]
-[ext_resource type="Texture2D" uid="uid://djetsicxkxxgi" path="res://assets/waculapng/FINAL10FPS_00003.png" id="33_g5jhy"]
-[ext_resource type="Texture2D" uid="uid://cfxnnuh75ywsq" path="res://assets/waculapng/FINAL10FPS_00004.png" id="34_holxr"]
-[ext_resource type="Texture2D" uid="uid://dnn0hj51lxpwp" path="res://assets/waculapng/FINAL10FPS_00005.png" id="35_mx1m4"]
-[ext_resource type="Texture2D" uid="uid://cyq5xfixjqwoi" path="res://assets/waculapng/FINAL10FPS_00006.png" id="36_4gjji"]
-[ext_resource type="Texture2D" uid="uid://db3jeffangr2y" path="res://assets/waculapng/FINAL10FPS_00007.png" id="37_u2ulf"]
-[ext_resource type="Texture2D" uid="uid://bsddf1ihrelvp" path="res://assets/waculapng/FINAL10FPS_00008.png" id="38_6e8lb"]
-[ext_resource type="Texture2D" uid="uid://dvpbk5uatvh1p" path="res://assets/waculapng/FINAL10FPS_00009.png" id="39_2gdjj"]
-[ext_resource type="Texture2D" uid="uid://cmi1sjb5mbyuk" path="res://assets/waculapng/FINAL10FPS_00010.png" id="40_sc3ue"]
-[ext_resource type="Texture2D" uid="uid://dcabkvl1dvmeg" path="res://assets/waculapng/FINAL10FPS_00011.png" id="41_lxlsd"]
-[ext_resource type="Texture2D" uid="uid://bexon8ayxryx4" path="res://assets/waculapng/FINAL10FPS_00012.png" id="42_ha2mi"]
-[ext_resource type="Texture2D" uid="uid://cb5pvb1j6rmj2" path="res://assets/waculapng/FINAL10FPS_00013.png" id="43_apa73"]
-[ext_resource type="Texture2D" uid="uid://k7uet0e5xoch" path="res://assets/waculapng/FINAL10FPS_00014.png" id="44_74r1k"]
+[ext_resource type="Texture2D" uid="uid://506s6ope4mdt" path="res://assets/waculaspad/FINAL10FPS SPAD_00002.png" id="2_4r5pv"]
+[ext_resource type="Texture2D" uid="uid://iinglfk5lx6j" path="res://assets/waculaspad/FINAL10FPS SPAD_00003.png" id="3_60mlk"]
+[ext_resource type="Texture2D" uid="uid://bbp1115lxr30u" path="res://assets/waculaspad/FINAL10FPS SPAD_00004.png" id="4_i4ail"]
+[ext_resource type="Texture2D" uid="uid://dsykqy53u87bh" path="res://assets/waculaspad/FINAL10FPS SPAD_00005.png" id="5_a38lo"]
+[ext_resource type="Texture2D" uid="uid://d0haepu8h7a7r" path="res://assets/waculaBieg/FINAL10FPS_00002.png" id="6_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://r5nkrnos61w1" path="res://assets/waculaBieg/FINAL10FPS_00003.png" id="7_wqfne"]
+[ext_resource type="Texture2D" uid="uid://bx31a3df7oll8" path="res://assets/waculaBieg/FINAL10FPS_00004.png" id="8_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://dvabwfn30f7xa" path="res://assets/waculaBieg/FINAL10FPS_00005.png" id="9_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://f0piagt3xs4h" path="res://assets/waculaBieg/FINAL10FPS_00006.png" id="10_487ah"]
+[ext_resource type="Texture2D" uid="uid://ou51yd2fi14f" path="res://assets/waculaBieg/FINAL10FPS_00007.png" id="11_bj30b"]
+[ext_resource type="Texture2D" uid="uid://dcbsweil8v72o" path="res://assets/waculaBieg/FINAL10FPS_00008.png" id="12_jc3p3"]
+[ext_resource type="Texture2D" uid="uid://dlsevhlrgsx40" path="res://assets/waculaBieg/FINAL10FPS_00009.png" id="13_hax0n"]
+[ext_resource type="Texture2D" uid="uid://co5itfbm1icym" path="res://assets/waculaBieg/FINAL10FPS_00010.png" id="14_t4otl"]
+[ext_resource type="Texture2D" uid="uid://bipsn2ddxakm4" path="res://assets/waculaBieg/FINAL10FPS_00011.png" id="15_j2b1d"]
+[ext_resource type="Texture2D" uid="uid://bquomqvotsrve" path="res://assets/waculaskok/FINAL10FPS SKOK_00002.png" id="16_4ni07"]
+[ext_resource type="Texture2D" uid="uid://dib5em0vv1r0d" path="res://assets/waculaskok/FINAL10FPS SKOK_00003.png" id="17_l71n6"]
+[ext_resource type="Texture2D" uid="uid://c671dre3hw3vd" path="res://assets/waculaskok/FINAL10FPS SKOK_00004.png" id="18_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://cmgyf8lkloh5b" path="res://assets/waculaskok/FINAL10FPS SKOK_00005.png" id="19_ujl30"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_no5bk"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_ujl30")
+"texture": ExtResource("2_4r5pv")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_31cv2")
+"texture": ExtResource("3_60mlk")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_pf23h")
+"texture": ExtResource("4_i4ail")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_dt7fs")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_wqfne")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_wnwbv")
+"texture": ExtResource("5_a38lo")
 }],
 "loop": 0,
 "name": &"down",
@@ -52,22 +41,34 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_ujl30")
+"texture": ExtResource("6_dt7fs")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_31cv2")
+"texture": ExtResource("7_wqfne")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_pf23h")
+"texture": ExtResource("8_wnwbv")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_dt7fs")
+"texture": ExtResource("9_gl8cc")
 }, {
 "duration": 1.0,
-"texture": ExtResource("6_wqfne")
+"texture": ExtResource("10_487ah")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_wnwbv")
+"texture": ExtResource("11_bj30b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_jc3p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_hax0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_t4otl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j2b1d")
 }],
 "loop": 1,
 "name": &"idle",
@@ -75,16 +76,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("11_md1ol")
+"texture": ExtResource("16_4ni07")
 }, {
 "duration": 1.0,
-"texture": ExtResource("12_bj30b")
+"texture": ExtResource("17_l71n6")
 }, {
 "duration": 1.0,
-"texture": ExtResource("13_jc3p3")
+"texture": ExtResource("18_ke2ow")
 }, {
 "duration": 1.0,
-"texture": ExtResource("14_hax0n")
+"texture": ExtResource("19_ujl30")
 }],
 "loop": 0,
 "name": &"jump",
@@ -92,43 +93,34 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("32_hhpqf")
+"texture": ExtResource("6_dt7fs")
 }, {
 "duration": 1.0,
-"texture": ExtResource("33_g5jhy")
+"texture": ExtResource("7_wqfne")
 }, {
 "duration": 1.0,
-"texture": ExtResource("34_holxr")
+"texture": ExtResource("8_wnwbv")
 }, {
 "duration": 1.0,
-"texture": ExtResource("35_mx1m4")
+"texture": ExtResource("9_gl8cc")
 }, {
 "duration": 1.0,
-"texture": ExtResource("36_4gjji")
+"texture": ExtResource("10_487ah")
 }, {
 "duration": 1.0,
-"texture": ExtResource("37_u2ulf")
+"texture": ExtResource("11_bj30b")
 }, {
 "duration": 1.0,
-"texture": ExtResource("38_6e8lb")
+"texture": ExtResource("12_jc3p3")
 }, {
 "duration": 1.0,
-"texture": ExtResource("39_2gdjj")
+"texture": ExtResource("13_hax0n")
 }, {
 "duration": 1.0,
-"texture": ExtResource("40_sc3ue")
+"texture": ExtResource("14_t4otl")
 }, {
 "duration": 1.0,
-"texture": ExtResource("41_lxlsd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("42_ha2mi")
-}, {
-"duration": 1.0,
-"texture": ExtResource("43_apa73")
-}, {
-"duration": 1.0,
-"texture": ExtResource("44_74r1k")
+"texture": ExtResource("15_j2b1d")
 }],
 "loop": 1,
 "name": &"run",
@@ -157,8 +149,9 @@ root_node = NodePath("../..")
 position = Vector2(6.556511e-07, 2.0000002)
 scale = Vector2(0.013888889, 0.013888889)
 sprite_frames = SubResource("SpriteFrames_no5bk")
-animation = &"idle"
-frame_progress = 0.42688775
+animation = &"run"
+frame = 8
+frame_progress = 0.20675984
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1033025031]
 position = Vector2(-1, 5.75)
